@@ -1,0 +1,863 @@
+[
+    {
+        "name": "Аналогии",
+        "description": [
+            "Как выброшенная на мель рыба, попавшая обратно в воду (говорится о человеке, находящемся в надлежащем окружении или получившем большую помощь)",
+            "Дословно: хороший меч не стареет. А если по-русски то: старый конь борозды не испортит или тряхнуть стариной.",
+            "Дословно: один камень - две птицы. По-нашему будет конечно же - одним выстрелом убить двух зайцев.",
+            "Дословно: утопить лодку и разбить котел. Т.е. сжечь мосты, исключить пути к отступлению.",
+            "Дословно: днем видеть сны. Русские аналоги: витать в облаках, строить замки из песка. Т.е. предаваться малосбыточным мечтам.",
+            "Дословно: любишь дом - люби и ворона (на крыше). любишь кататься - люби и санки возить.",
+            "Дословно: нарисовав дракона подрисовать зрачки. Иначе: последний штрих, вишенка на торте.",
+            "Дословно: камень утонул в море. По-нашему: кануть в воду, бесследно исчезнуть.",
+            "Дословно: слева, справа - становится трудно. Куда ни киннь - везде клин",
+            "Дословно: зуб менять на зуб. У нас - глаз за глаз",
+            "Дословно: Мутная вода, нащупывать рыбу. По-нашему: ловить рыбу в мутной воде",
+            "Дословно: На половину войти в землю. По-нашему: одной ногой в могиле, дышать на ладан.",
+            "Дословно: начало, конец - сног на голову. По-нашему: ставить телегу впереди лошади",
+            "Дословно: беда с неба падает. Как снег на голову",
+            "Голова тяжелая, а ноги леггие. По-нашему: колосс на глинянных ногах<br>. Говорится о чем то массивном, но не устойчивом.",
+            "Дословно: Плакать, смеяться не получается. По-нашему: смех сквозь слезы.",
+            "С миру по нитке. Курочка по зернышку клюет. На китайском звучит как - из подмышек насобирать шерсти на меховое пальто"
+        ],
+        "answer": [
+            "如鱼得水 <br> rú yú dé shuǐ",
+            "宝刀不老 <br> bǎo dāo bù lǎo",
+            "一石二鸟 <br> yī shí èr niǎo",
+            "沉舟破釜 <br> chén zhōu pò fǔ",
+            "白日做梦 <br> bái rì zuò mèng",
+            "爱屋及乌 <br> ài wū jí wū",
+            "画龙点睛 <br> huà lóng diǎn jīng",
+            "石沉大海 <br> shí chén dà hǎi",
+            "左右为难 <br> zuǒ yòu wéi nán",
+            "以牙还牙 <br> yǐ yá huán yá",
+            "浑水摸鱼 <br> hún shuǐ mō yú",
+            "半截入土 <br> bàn jié rù tǔ",
+            "本末倒置 <br> běn mò dǎo zhì",
+            "祸从天降 <br> huò cóng tiān jiàng",
+            "头重脚轻 <br> tóu zhòng jiǎo qīng",
+            "哭笑不得 <br> kū xiào bù dé",
+            "集腋成裘 <br> jí yè chéng qiú"
+        ],
+        "examples": [
+            "他在聚会上真是<span class='hnt'>如鱼得水<\/span><br>tā zài jùhuì shang zhēn shi <span class='hnt'>rú yú dé shuǐ<\/span><br>На вечеринках он как рыба в воде",
+            "除非你正身在美国，否则你也许就不知道其实美国队仍<span class='hnt'>宝刀不老<\/span><br>chúfēi nǐ zhèngshēn zài měiguó fǒuzé nǐ yěxǔ jiù bù zhīdào qíshí měiguóduì réng <span class='hnt'>bǎo dāo bù lǎo<\/span><br>Если вы не находитесь в США, вы можете не знать, что сборная США по-прежнему в хорошей форме",
+            "<span class='hnt'>一石二鸟<\/span>的结果<br><span class='hnt'>yī shí èr niǎo<\/span> de jiéguǒ<br>Выигрышнй результат, словно двух зайцев - одним выстрелом",
+            "在面临绝境时，他选择了<span class='hnt'>沉舟破釜<\/span>，决定全力以赴，不再有任何退路<br>zài miànlín juéjìng shí ， tā xuǎnzé le <span class='hnt'>chén zhōu pò fǔ<\/span> ， juédìng quánlìyǐfù ， bù zài yǒu rènhé tuìlù<br>Оказавшись в отчаянной ситуации он решил сжечь все пути к отступлению и бороться изо всех сил",
+            "他只会<span class='hnt'>白日做梦<\/span><br>tā zhǐ huì <span class='hnt'>bái rì zuò mèng<\/span><br>Ничего кроме фантазий от него не дождаться",
+            "她很喜欢法国时装，<span class='hnt'>爱屋及乌<\/span>，也喜欢上了法国的文化<br>tā hěn xǐhuan fǎguó shízhuāng <span class='hnt'>ài wū jí wū<\/span> yě xǐhuan shàng le fǎguó de wénhuà<br>Ей нравиласть французская мода, пришлость полюбить и французскую культуру",
+            "文章的最后一段起了<span class='hnt'>画龙点睛<\/span>的作用<br>wénzhāng de zuìhòu yīduàn qǐ le <span class='hnt'>huà lóng diǎn jīng<\/span> de zuòyòng<br>Последний абзац статьи — это завершающий штрих.",
+            "在无数封信<span class='hnt'>石沉大海<\/span>后，他明白了，父母抛弃了他<br>zài wúshù fēngxìn <span class='hnt'>shí chén dà hǎi<\/span> hòu tā míngbai le fùmǔ pāoqì le tā<br>Не получил ответа на многочисленные письма, он понял, что родители отказались от него",
+            "他<span class='hnt'>左右为难<\/span>，不知如何是好<br>tā <span class='hnt'>zuǒ yòu wéi nán<\/span> bùzhī rúhé shì hǎo<br>Он оказался в затруднительном положении и не видел выхода",
+            "他经常<span class='hnt'>以牙还牙<\/span><br>tā jīngcháng <span class='hnt'>yǐ yá huán yá<\/span><br>Он часто агрессивен в ответ на обиду",
+            "<span class='hnt'>浑水摸鱼<\/span>是他们惯用伎俩<br><span class='hnt'>hún shuǐ mō yú<\/span> shì tāmen guànyòng jìliǎng<br>Ловля рыбы в мутной воде — это трюк, к которому они часто прибегают",
+            "他都<span class='hnt'>半截入土<\/span>了还这么有活力<br>tā dōu <span class='hnt'>bàn jié rù tǔ<\/span> le hái zhème yǒu huólì<br>Он хоть одной ногой в могиле, но все еще энергичен",
+            "强调方法却忽视内容是<span class='hnt'>本末倒置<\/span><br>qiángdiào fāngfǎ què hūshì nèiróng shì <span class='hnt'>běn mò dào zhì<\/span><br>Акцентироваться на методе, но игнорировать содержание — значит ставить телегу впереди лошади.",
+            "就在他们即将完成重要项目之际，电脑突然崩溃，所有资料丢失，真是<span class='hnt'>祸从天降<\/span><br>jiùzài tāmén jíjiāng wánchéng zhòngyào xiàngmù zhī jì ， diànnǎo tūrán bēngkuì ， suǒyǒu zīliào diūshī ， zhēnshì <span class='hnt'>huò cóng tiān jiàng<\/span><br>Когда они собирались завершить важный проект, их компьютер внезапно сломался, и все данные были потеряны. Это было как снег на голову.",
+            "葡萄酒让他有点儿<span class='hnt'>头重脚轻<\/span><br>pútáojiǔ ràng tā yǒudiǎnr <span class='hnt'>tóu zhòng jiǎo qīng<\/span><br>От вина он стал нетвердо стоять на ногах",
+            "看到她那副狼狈相，真叫我<span class='hnt'>哭笑不得<\/span><br>kàndào tā nà fù lángbèi xiàng zhēn jiào wǒ <span class='hnt'>kū xiào bù dé<\/span><br>Ее жалкий вид и позабавил и расстроил меня",
+            "如果我们每个人都捐助一点零用钱，<span class='hnt'>集腋成裘<\/span>，就是一笔很大的数目，许多失学儿童就能重新上学了<br>Rúguǒ wǒmen měi gèrén dōu juānzhù yī diǎn líng yòng qián, <span class='hnt'>jí yè chéng qiú<\/span>, jiùshì yī bǐ hěn dà de shùmù, xǔduō shīxué értóng jiù néng chóngxīn shàngxuéle<br>Если каждый из нас пожертвует немного карманных денег, это составит огромную сумму, и многие дети, не посещающие школу, смогут вернуться в нее"
+        ]
+    },
+    {
+        "name": "Весна",
+        "description": [
+            "залитая солнцем и очаровательная сцена весны; чудесное весеннее солнышко",
+            "буйство (или пламя) красок; тысячи пурпурных и красных; изобилие процветающих профессий",
+            "весенний дождь так же ценен, как масло",
+            "полный жизненной энергии",
+            "весенние краски наполняют сад",
+            "воздух наполнен весной",
+            "поют птицы и благоухают цветы (как в погожий весенний день); буквально. пение птиц и ароматные цветы; опьянение прекрасного весеннего дня",
+            "пришла весна и расцвели цветы",
+            "пусть расцветают сто цветов — свободное развитие различных художественных форм и стилей.",
+            "легкий ветерок и небольшой дождь — нежно и мягко"
+        ],
+        "answer": [
+            "春光明媚 <br> chūn guāng míng mèi",
+            "万紫千红 <br> wàn zǐ qiān hóng",
+            "春雨如油 <br> chūn yǔ rú yóu",
+            "生机勃勃 <br> shēng jī bó bó",
+            "春色满园 <br> chūn sè mǎn yuán",
+            "春意盎然 <br> chūn yì àng rán",
+            "鸟语花香 <br> niǎo yǔ huā xiāng",
+            "春暖花开 <br> chūn nuǎn huā kāi",
+            "百花齐放 <br> bǎi huā qí fàng",
+            "和风细雨 <br> hé fēng xì yǔ"
+        ],
+        "examples": [
+            "在<span class='hnt'>春光明媚<\/span>的日子里，老师带我们到郊外去踏青<br>zài <span class='hnt'>chūn guāng míng mèi<\/span> de rìzǐ lǐ ， lǎoshī dài wǒmén dào jiāowài qù tàqīng<br>Ясным весенним днем учительница повела нас на загородную прогулку",
+            "百花盛开，<span class='hnt'>万紫千红<\/span><\/br>Bǎihuā shèngkāi, <span class='hnt'>wàn zǐ qiān hóng<\/span><\/br>Цветы всех сортов распускаются в буйстве красок",
+            "夜已黑了,此时正是<span class='hnt'>春雨如油<\/span>的季节,外面淅淅沥沥的细雨逐渐变大,雨点击打大地的声音打破了夜晚的宁静<br>yè yǐ hēi le , cǐ shí zhèngshì <span class='hnt'>chūn yǔ rú yóu<\/span> de jìjié , wàimiàn xīxīlìlì de xìyǔ zhújiàn biàndà , yǔdiǎn jīdǎ dàdì de shēngyīn dǎ pò le yèwǎn de níngjìng<br>Смеркалось. Это действительно был сезон драгоценных дождей. Морось снаружи постепенно усиливалась, и звук падающих на землю капель нарушал спокойствие ночи.",
+            "改革开放以来，我国的民营企业<span class='hnt'>生机勃勃<\/span><br>gǎigé kāifàng yǐlái ， wǒguó de mínyíng qǐyè <span class='hnt'>shēng jī bó bó<\/span><br>После реформ открытости в нашей стране началии активно развиваться частные предприятия",
+            "<span class='hnt'>春色满园<\/span>关不住, 一枝红杏出墙来<br><span class='hnt'>chūn sè mǎn yuán<\/span> guānbuzhù, yī zhī hóngxìng chūqiáng lái<br>Весенние краски наполняют сад и их невозможно сдержать. Из-за стены выглядывает ветка, увешеная красными абрикосовыми цветами.",
+            "北方还是隆冬季节,而南方却已<span class='hnt'>春意盎然<\/span>了<br>běifāng haishì lóngdōng jìjié , ér nánfāng què yǐ <span class='hnt'>chūn yì àng rán<\/span> le<br>На севере все еще середина зимы, но на юге уже вовсю чувствуется весна.",
+            "春天了,花园里<span class='hnt'>鸟语花香<\/span><br>chūntiān le , huāyuán lǐ <span class='hnt'>niǎo yǔ huā xiāng<\/span><br>Весна, птицы поют и цветы в саду благоухают.",
+            "在这<span class='hnt'>春暖花开<\/span>的时节,我们应该外出旅游<br>zài zhè <span class='hnt'>chūn nuǎn huā kāi<\/span> de shíjié , wǒmén yīnggāi wàichū lǚyóu<br>В этом весеннем сезоне нам следует отправиться в путешествие.",
+            "班级课余活动要<span class='hnt'>百花齐放<\/span>，不要搞千篇一律<br>bānjí kèyú huódòng yào <span class='hnt'>bǎi huā qí fàng<\/span> ， bù yào gǎo qiānpiānyīlǜ<br>Внеклассная активность должна быть разнообразной, а не монотонной",
+            "<span class='hnt'>和风细雨<\/span>地开展批评和自我批评<br><span class='hnt'>hé fēng xì yǔ<\/span> de kāizhǎn pīpíng hé zìwǒ pīpíng<br>критика и самокритика должны быть как легкий ветер и слабый дождь"
+        ]
+    },
+    {
+        "name": "Время",
+        "description": [
+            "Время драгоценно.; Одно мгновение стоит тысячи золотых монет",
+            "День и ночь; круглосуточно; продолжать день ночью",
+            "Быстро меняться; меняться к лучшему день за днем ​​и месяц за месяцем; меняться изо дня в день; привносить новые изменения",
+            "В течение трех или пяти лет; через пару лет; много лет",
+            "Из года в год; на протяжении многих лет; круглый год",
+            "Снова и снова, время от времени"
+        ],
+        "answer": [
+            "一刻千金 <br> yī kè qiān jīn",
+            "夜以继日 <br> yè yǐ jì rì",
+            "日新月异 <br> rì xīn yuè yì",
+            "三年五载 <br> sān nián wǔ zǎi",
+            "长年累月 <br> cháng nián lěi yuè",
+            "隔三岔五 <br> gé sān chà wǔ"
+        ],
+        "examples": [
+            "视时间为<span class='hnt'>一刻千金<\/span>的上班族们<br>shì shíjiān wéi <span class='hnt'>yīkèqiānjīn<\/span> de shàngbānzúmen<br>Тип людей, которые ходят на работу каждый день и считают время деньгами",
+            "工程在<span class='hnt'>夜以继日<\/span>地进行<br>gōngchéng zài <span class='hnt'>yèyǐjìrì<\/span> de jìnxíng<br>Работа над проектом идет днем ​​и ночью<br>医生和护士已经<span class='hnt'>夜以继日<\/span>地工作很久了<br>yīshēng hé hùshi yǐjīng <span class='hnt'>yèyǐjìrì<\/span> de gōngzuò hěnjiǔ le<br>Врачи и медсестры уже давно работают день и ночь.",
+            "技术<span class='hnt'>日新月异<\/span><br>jìshù <span class='hnt'>rìxīnyuèyì<\/span><br>Технологии быстро меняются<br><span class='hnt'>日新月异<\/span>的世界<br><span class='hnt'>rìxīnyuèyì<\/span> de shìjiè<br>Стремительно меняющийся мир",
+            "农村改革三年见效，城市改革时间要长一些，<span class='hnt'>三年五载<\/span>也会见效<br>nóngcūn gǎigé sān nián jiànxiào, chéngshì gǎigé shíjiān yào zhǎng yīxiē, <span class='hnt'>sān nián wǔ zǎi<\/span> yě huì jiànxiào<br>Потребовалось три года, чтобы сельская реформа дала результаты, а для городской реформы потребуется больше времени — от трех до пяти лет.",
+            "他<span class='hnt'>长年累月<\/span>在西北从事野外工作<br>tā <span class='hnt'>chángniánlěiyuè<\/span> zài xīběi cóngshì yěwài gōngzuò<br>Из года в год он проводил полевые исследования на Северо-Западе<br>空气里<span class='hnt'>长年累月<\/span>充满着浓烟和蒸气<br>kōngqì li <span class='hnt'>chángniánlěiyuè<\/span> chōngmǎn zhe nóngyān hé zhēngqì<br>Облака дыма и пара навсегда заполнили собой воздух",
+            "<span class='hnt'>隔三岔五<\/span>地出差<br><span class='hnt'>Gé sān chà wǔ<\/span> de chūchāi<br>Время от времени ездить в командировки<br>他和猪的区别就在于，猪不能变成他，但是他<span class='hnt'>隔三差五<\/span>就变成猪<br>Tā hé zhū de qūbié jiù zàiyú, zhū bùnéng biàn chéng tā, dànshì tā <span class='hnt'>gésānchàwǔ<\/span> jiù biàn chéng zhū<br>Разница между ним и свиньей в том, что свинья не может превратиться в него, но он время от времени превращается в свинью."
+        ]
+    },
+    {
+        "name": "Гордость, надменность",
+        "description": [
+            "предаваться самолюбованию; одинокий цветок, влюбленный в собственный аромат; быть самовлюбленным",
+            "гордиться своими достижениями",
+            "считать всех и вся ниже своего достоинства; снисходительный; высокомерный",
+            "быть высокомерным; считать всех ниже своего достоинства",
+            "быть очень довольным собой; быть гордым; самодовольным",
+            "высокомерный; считать себя исключительным; иметь о себе непомерно высокое мнение; зазнаться",
+            "быть чрезмерно гордым своими способностями; быть тщеславным и презрительным; действовать с чрезмерной уверенностью в своих способностях и смотреть свысока на других",
+            "иметь о себе слишком высокое мнение; быть самомнительным; возвеличивать себя; быть высокомерным",
+            "забыть обо всем, кроме самого себя",
+            "быть крайне тщеславным; заносчивым; напускать на себя вид самомнения",
+            "самодовольный; тщеславный; важничать; самоуверенный"
+        ],
+        "answer": [
+            "孤芳自赏 <br> gū fāng zì shǎng",
+            "居功自傲 <br> jū gōng zì ào",
+            "目空一切 <br> mù kōng yī qiè",
+            "目中无人 <br> mù zhōng wú rén",
+            "自鸣得意 <br> zì míng dé yì",
+            "自命不凡 <br> zì mìng bù fán",
+            "恃才傲物 <br> shì cái ào wù",
+            "妄自尊大 <br> wàng zì zūn dà",
+            "忘乎所以 <br> wàng hū suǒ yǐ",
+            "唯我独尊 <br> wéi wǒ dú zūn",
+            "自高自大 <br> zì gāo zì dà"
+        ],
+        "examples": [
+            "中国人从<span class='hnt'>孤芳自赏<\/span>到迷失彷徨<br>zhōngguórén cóng <span class='hnt'>gū fāng zì shǎng<\/span> dào míshī pánghuáng<br>Китайцы пережили этот процесс от восхищения собой до потери себя.",
+            "他虽然已经被评为国家有突出贡献的专家,但从不<span class='hnt'>居功自傲<\/span><br>Tā suīrán yǐjīng bèi píng wèi guójiā yǒu túchū gòngxiàn de zhuānjiā, dàn cóng bù <span class='hnt'>jūgōngzì'ào,<\/span><br>Хотя его и называют экспертом, внесшим выдающийся вклад в развитие страны, он никогда не присваивал себе эти заслуги.",
+            "当她坐在钢琴旁的时候，显出<span class='hnt'>目空一切<\/span>的样子<br>dāng tā zuò zài gāngqín páng de shíhou xiǎnchū <span class='hnt'>mù kōng yī qiè<\/span> deyàng zi<br>Сидя за пианино, она казалась такой высокомерной.",
+            "她少年得志，<span class='hnt'>目中无人<\/span>，不过没有表露出来<br>tā shào nián dé zhì <span class='hnt'>mù zhōng wú rén<\/span> bùguò méiyǒu biǎolù chulai<br>В юности она брала от жизни все пренебрегая другими, хотя и держала свои мысли при себе..",
+            "他给了我们一个<span class='hnt'>自鸣得意<\/span>的微笑<br>tā gěi le wǒ men yī gè <span class='hnt'>zì míng dé yì<\/span> de wēixiào<br>Он одарил нас самодовольной улыбкой<br>全文的语调满是<span class='hnt'>自鸣得意<\/span>，使人读起来很不舒服<br>quánwén de yǔdiào mǎn <span class='hnt'>shì zì míng dé yì<\/span> shǐ rén dú qǐ lai hěn bù shū fu<br>Тон всего этого текста чрезвычайно бахвальный, из-за этого его просто невозможно читать.",
+            "舞池里那个人真<span class='hnt'>自命不凡<\/span><br>wǔchí li nà ge rén zhēn <span class='hnt'>zì mìng bù fán<\/span><br>Этот парень на танцполе настоящий воображала",
+            "她并不是像大家口中说的那样<span class='hnt'>恃才傲物<\/span><br>Tā bìng bùshì xiàng dàjiā kǒuzhōng shuō dì nàyàng <span class='hnt'>shì cái ào wù<\/span><br>Она не такая высокомерная, как все говорят",
+            "她明显犯了<span class='hnt'>妄自尊大<\/span>的毛病<br>tā míngxiǎn fàn le <span class='hnt'>wàng zì zūn dà<\/span> de máo bìng<br>Она явно страдает манией величия<br><span class='hnt'>妄自尊大<\/span>的小人<br><span class='hnt'>wàng zì zūn dà<\/span> de xiǎorén<br>Мелкий сноб",
+            "在成功前不要<span class='hnt'>忘乎所以<\/span><br>zài chénggōng qián bùyào <span class='hnt'>wàng hū suǒ yǐ<\/span><br>Не стоит задаваться до успешного завершения",
+            "<span class='hnt'>唯我独尊<\/span>的样子<br><span class='hnt'>wéi wǒ dú zūn<\/span> de yàngzi<br>Надменный вид",
+            "他<span class='hnt'>自高自大<\/span>，所以他除了他自己，不可能真正去爱一个人<br>tā <span class='hnt'>zì gāo zì dà<\/span> suǒyǐ tā chúle tā zìjǐ bù kěnéng zhēnzhèng qù ài yī gè rén<br>Его эгоизм мешал ему по-настоящему любить кого-либо, кроме себя.<br>自我评价应该实事求是，不要<span class='hnt'>自高自大<\/span>，也不要妄自菲薄<br>zìwǒ píngjià yīnggāi shíshìqiúshì bùyào <span class='hnt'>zì gāo zì dà<\/span> yě bùyào wàngzìfěibó<br>Мы должны быть реалистичны в своей самооценке, не зазнаваясь и не принижая себя"
+        ]
+    },
+    {
+        "name": "Дракон",
+        "description": [
+            "Нескончаемый поток лошадей и экипажей; интенсивное движение",
+            "Отважный как дракон и живучий как тигр",
+            "Дословно: войны драконов, битвы тигров; жестокая битва между гигантами",
+            "Дух лошади-дракона; старый, но еще полный жизни",
+            "Живой и энергичный в каллиграфии",
+            "Поднимающиеся драконы и прыгающие тигры (сцена бурной деятельности)",
+            "Место, такое как пруд дракона и логово тигра — опасное место",
+            "Ходить, как дракон, и шагать, как тигр; могучая и внушающая трепет осанка"
+        ],
+        "answer": [
+            "车水马龙 <br> chē shuǐ mǎ lóng",
+            "生龙活虎 <br> shēng lóng huó hǔ",
+            "龙争虎斗 <br> lóng zhēng hǔ dòu",
+            "龙马精神 <br> lóng mǎ jīng shén",
+            "龙飞凤舞 <br> lóng fēi fèng wǔ",
+            "龙腾虎跃 <br> lóng téng hǔ yuè",
+            "龙潭虎穴 <br> lóng tán hǔ xué",
+            "龙骧虎步 <br> lóng xiāng hǔ bù"
+        ],
+        "examples": [
+            "越南河内的夜晚，街道人流拥挤、<span class='hnt'>车水马龙<\/span><br>yuènán hénèi de yèwǎn ， jiēdào rénliú yōngjǐ 、 <span class='hnt'>chē shuǐ mǎ lóng<\/span><br>Улицы Ханоя были заполнены вечерним транспортом и пешеходами.",
+            "这种自由能让你<span class='hnt'>生龙活虎<\/span><br>zhè zhǒng zìyóu néng ràng nǐ <span class='hnt'>shēng lóng huó hǔ<\/span><br>Эта свобода оживит тебя.",
+            "他们会在《<span class='hnt'>龙争虎斗<\/span>IV》中砍杀人头、断人脊骨<br>tāmén huì zài 《 <span class='hnt'>lóng zhēng hǔ dǒu<\/span> IV》 zhōng kǎnshā réntóu 、 duàn rén jǐgǔ<br>В Mortal Kombat IV они отрубают головы и ломают позвоночники.",
+            "祝好运、健康、<span class='hnt'>龙马精神<\/span>伴你度过一个快乐新年<br>zhù hǎoyùn 、 jiànkāng 、 <span class='hnt'>lóng mǎ jīng shén<\/span> bàn nǐ dùguò yīgè kuàilè xīnnián<br>Удачи, здоровья, хорошего настроения. Я желаю вам счастливого Нового года<br>它既体现了中国旅游文化的深厚底蕴，又寓意着事业的<span class='hnt'>龙马精神<\/span><br>tā jì tǐxiàn le zhōngguó lǚyóu wénhuà de shēnhòu dǐyùn yòu yùyì zhe shìyè de <span class='hnt'>lóngmǎjīngshén<\/span><br>Он воплощает в себе не только глубокую китайскую туристическую культуру, но и дух лошади и дракона.",
+            "所以，他一边<span class='hnt'>龙飞凤舞<\/span>一边说，我在军团的职责是什么呢<br>suǒyǐ ， tā yībiān <span class='hnt'>lóng fēi fèng wǔ<\/span> yībiān shuō ， wǒ zài jūntuán de zhízé shì shénme ne<br>Итак, сказал он, быстро рисуя (иероглифы), каковы будут мои обязанности в легионе?",
+            "同时，祝愿IT精英们在各自的领域里<span class='hnt'>龙腾虎跃<\/span><br>tóngshí ， zhùyuàn IT jīngyīng mén zài gèzì de lǐngyù lǐ <span class='hnt'>lóng téng hǔ yuè<\/span><br>Между тем, мы желаем ИТ-элитам процветания в своих областях.",
+            "那警察身陷<span class='hnt'>龙潭虎穴<\/span>,幸而未被匪首发觉,否则无生还之理<br>nà jǐngchá shēnxiàn <span class='hnt'>lóng tán hǔ xué<\/span> , xìngér wèi bèi fěishǒu fājué , fǒuzé wú shēnghuán zhī lǐ<br>Полицейский попал в бандитский притон,  к счастью главарь его не распознал, иначе его(полицейского) бы убили",
+            "丹西<span class='hnt'>龙骧虎步<\/span>,英姿勃发,在一众精悍军官的簇拥下,昂首迈入宴会大厅<br>dānxī <span class='hnt'>lóng xiāng hǔ bù<\/span> , yīngzībófā , zài yī zhòng jīnghàn jūnguān de cùyōng xià , ángshǒu màirù yànhuì dàtīng<br>Даньси вошел в банкетный зал величавой походкой с высоко поднятой головой и в окружении группы элитных офицеров."
+        ]
+    },
+    {
+        "name": "Депрессия, разочарование",
+        "description": [
+            "Удручённый; подавленный; опустошенный",
+            "Быть сильно разочарованным",
+            "Приходить\/впадать в уныние; чувствовать себя подавленным",
+            "Чувствовать себя подавленным\/удрученным"
+        ],
+        "answer": [
+            "心灰意冷 <br> xīn huī yì lěng",
+            "大失所望 <br> dà shī suǒ wàng",
+            "灰心丧气 <br> huī xīn sàng qì",
+            "黯然神伤 <br> àn rán shén shāng"
+        ],
+        "examples": [
+            "由于找不到工作，他变得<span class='hnt'>心灰意冷<\/span><br>yóuyú zhǎobùdào gōngzuò tā biànde <span class='hnt'>xīn huī yì lěng<\/span><br>Он разочаровался, потому что не мог найти работу.",
+            "这条消息让当地的人<span class='hnt'>大失所望<\/span><br>zhè tiáo xiāoxi ràng dāngdì de rén <span class='hnt'>dà shī suǒ wàng<\/span><br>Эта новость стала разочарованием для местных жителей..",
+            "他一遇到困难就<span class='hnt'>灰心丧气<\/span><br>tā yī yùdào kùnnan jiù <span class='hnt'>huī xīn sàng qì<\/span><br>Он легко впадает в уныние из-за трудностей.<br>他懒散，<span class='hnt'>灰心丧气<\/span>，倒运成了他习以为常的事<br>tā lǎnsǎn <span class='hnt'>huīxīnsàngqì<\/span> dǎoyùn chéng le tā xíyǐwéicháng de shì<br>Он был ленивым и унылым, и невезение стало для него обычным делом",
+            "因为美貌不在，她的眼里总是<span class='hnt'>黯然神伤<\/span><br>yīnwèi měimào bùzài tā de yǎnli zǒngshì <span class='hnt'>àn rán shén shāng<\/span><br>Ее взгляд все время печален из-за уходящей ее красоты."
+        ]
+    },
+    {
+        "name": "Животные",
+        "description": [
+            "Все вещи принимают новый вид; все выглядит новым и свежим<br>(весной) природа приобретает новый вид",
+            "Прикрыть голову и ускользнуть, как крыса – удрать (или убежать), как испуганная крыса",
+            "Кукарекать как петух и воровать как собака ",
+            "Великолепная армия с тысячами людей и лошадей; впечатляющая демонстрация живой силы<br>Вся королевская конница и вся королевская рать",
+            "Починить загон после потери овцы ",
+            "Видеть лук, отраженный в чашке в виде змеи; излишние подозрения<br>чрезмерный страх",
+            "Играть на лютне корове; обратиться не к той аудитории<br>метать бисер перед свиньями; как об стеку горох",
+            "Держать свечу дьяволу <br>Шакалить перед тигром — помочь негодяю совершить злодеяние<br>Выступать в роли сообщника тигра; помочь злодею совершить зло",
+            "Осел из Гуйчжоу исчерпал свои возможности; находиться в тупике",
+            "Мышь видит только на дюйм; видеть только то, что под носом - быть недальновидным",
+            "Иметь спину как у тигра, и поясницу как у медведя; сбитый и коренастый",
+            "Стоять у пня и ждать, пока на него налетит заяц; надеяться на удачу - ждать с моря погоды"
+        ],
+        "answer": [
+            "万象更新 <br> wàn xiàng gēng xīn",
+            "抱头鼠窜 <br> bào tóu shǔ cuàn",
+            "鸡鸣狗盗 <br> jī míng gǒu dào",
+            "千军万马 <br> qiān jūn wàn mǎ",
+            "亡羊补牢 <br> wáng yáng bǔ láo",
+            "杯弓蛇影 <br> bēi gōng shé yǐng",
+            "对牛弹琴 <br> duì niú tán qín",
+            "为虎作伥 <br> wèi hǔ zuò chāng",
+            "黔驴技穷 <br> qián lǘ jì qióng",
+            "鼠目寸光 <br> shǔ mù cùn guāng",
+            "虎背熊腰 <br> hǔ bèi xióng yāo",
+            "守株待兔 <br> shǒu zhū dài tù"
+        ],
+        "examples": [
+            "人们说，绿色使人觉得大地回春<span class='hnt'>万象更新<\/span>，是使人心旷神怡的颜色<br>rénmen shuō lǜsè shǐ rén juéde dàdì huíchūn <span class='hnt'>wàn xiàng gēng xīn<\/span> shì shǐ rén xīnkuàngshényí de yánsè<br>Люди считают, что зеленый цвет освежает и расслабляет",
+            "一支英国巡逻队被三只犀牛吓得<span class='hnt'>抱头鼠窜<\/span><br>yī zhī yīngguó xúnluó duì bèi sān zhǐ xīniú xiàde <span class='hnt'>bào tóu shǔ cuàn<\/span><br>Три носорога обратили в бегство британский патруль",
+            "<span class='hnt'>鸡鸣狗盗<\/span>之徒<br><span class='hnt'>jī míng gǒu dào<\/span> zhī tú<br>Злые люди, которые прибегают к мелким уловкам",
+            "就业之路成了<span class='hnt'>千军万马<\/span>要过的独木桥<br>jiùyè zhī lù chéng le <span class='hnt'>qiān jūn wàn mǎ<\/span> yào guò de dúmùqiáo<br>Путь к трудоустройству превратился в узеникий мостик, по которому шла армада",
+            "<span class='hnt'>亡羊补牢<\/span>, 犹未为晚<br><span class='hnt'>Wáng yáng bǔ láo<\/span>, yóu wèi wéi wǎn<br>Еще не поздно исправить ситуацию даже после того, как овца потерялась. Никогда не поздно попробовать.",
+            "那只是件衣服！别<span class='hnt'>杯弓蛇影<\/span>，自己吓自己<br>nà zhǐ shì jiàn yīfu bié <span class='hnt'>bēi gōng shéy ǐng<\/span> zìjǐ xià zìjǐ<br>Это всего лишь клочок ткани, не пугай себя своим же воображением",
+            "他们示意他举止不当，如同<span class='hnt'>对牛弹琴<\/span><br>tāmen shìyì tā jǔzhǐ bùdàng rútóng <span class='hnt'>duì niú tán qín<\/span><br>Все их намеки об его ненадлежащем поведении были как об стенку горох",
+            "当地恶霸的狗腿子<span class='hnt'>为虎作伥<\/span>，欺压百姓<br>dāngdì èbà de gǒutuǐzi <span class='hnt'>wèi hǔ zuò chāng<\/span> qīyā bǎixìng<br>Приспешники местного тирана, выслуживаясь перед ним, угнетали население",
+            "他已经<span class='hnt'>黔驴技穷<\/span>了<br>tā yǐjīng <span class='hnt'>qián lǘ jì qióng<\/span> le<br>Он уже не знал, что и делать",
+            "只有<span class='hnt'>鼠目寸光<\/span>的人才看不见教育的重要性<br>zhǐyǒu <span class='hnt'>shǔ mù cùn guāng<\/span> de rén cái kànbùjiàn jiàoyù de zhòngyàoxìng<br>Только недальновидный человек может не разглядеть важность образования",
+            "<span class='hnt'>虎背熊腰<\/span>的运动员<br><span class='hnt'>hǔ bèi xión gyāo<\/span> de yùndòngyuán<br>Спортсмен с широкой спиной",
+            "妄想可以<span class='hnt'>守株待兔<\/span>，实在愚不可及<br>wàngxiǎng kěyǐ <span class='hnt'>shǒu zhū dài tù<\/span> shízài yúbùkějí<br>Напрасные старания в ожидании счасливой случайности в действительности - невообразимая глупость"
+        ]
+    },
+    {
+        "name": "Зима",
+        "description": [
+            "Мир льда и снега; замерзшая и покрытая снегом земля; быть полностью покрытым льдом и снегом",
+            "Погода холодная, земля замерзла; замерзание",
+            "Снег сверкает белизной",
+            "Так холодно,что капающая вода превращается в лед",
+            "Разгар зимы; морозная\/суровая зима"
+        ],
+        "answer": [
+            "冰天雪地 <br> bīng tiān xuě dì",
+            "天寒地冻 <br> tiān hán dì dòng",
+            "白雪皑皑 <br> bái xuě ái ái",
+            "滴水成冰 <br> dī shuǐ chéng bīng",
+            "寒冬腊月 <br> hán dōng là yuè"
+        ],
+        "examples": [
+            "这个部队的士兵经过训练可以在<span class='hnt'>冰天雪地<\/span>里生存<br>zhè ge bùduì de shìbīng jīngguò xùnliàn kěyǐ zài <span class='hnt'>bīng tiān xuě dì<\/span> li shēngcún<br>Солдаты подразделения обучены выживать в условиях снега и холода.",
+            "<span class='hnt'>天寒地冻<\/span>，覆雪的小屋显得更加贫穷<br><span class='hnt'>tiān hán dì dòng<\/span> fù xuě de xiǎowū xiǎnde gèng jiā pínqióng<br>В морозную погоду заснеженный домишко выглядит еще более убогим.",
+            "<span class='hnt'>白雪皑皑<\/span>的山峦<br><span class='hnt'>bái xuě ái ái<\/span> de shānluán<br>Заснеженные горные хребты.",
+            "天气冷，以至于<span class='hnt'>滴水成冰<\/span><br>tiānqì lěng yǐzhìyú <span class='hnt'>dī shuǐ chéng bīng<\/span><br>Погода такая холодная, что капли воды застывают на лету.",
+            "时值<span class='hnt'>寒冬腊月<\/span><br>shízhí <span class='hnt'>hán dōng là yuè<\/span><br>Это было в разгар зимы."
+        ]
+    },
+    {
+        "name": "Злость, отвращение",
+        "description": [
+            "очень разозлиться",
+            "дословно - волосы встают дыбом на голове от гнева, так что слетает шляпа; кипеть от гнева",
+            "внезапно разозлиться",
+            "шипеть от злости, быть в ярости",
+            "скрежетать зубами; проявление крайнего гнева; шипеть от ярости сквозь стиснутые зубы",
+            "горько ненавидеть; непримиримая ненависть; ненавидеть; анафема",
+            "ненавидеть зло, как ненавидишь врага",
+            "ненавидеть кого-либо до мозга костей"
+        ],
+        "answer": [
+            "火冒三丈 <br> huǒ mào sān zhàng",
+            "怒发冲冠 <br> nù fā chōng guān",
+            "勃然大怒 <br> bó rán dà nù",
+            "怒气冲冲 <br> nù qì chōngchōng ",
+            "咬牙切齿 <br> yǎo yá qiē chǐ",
+            "深恶痛绝 <br> shēn è tòng jué",
+            "疾恶如仇 <br> jí è rú chóu",
+            "恨之入骨 <br> hèn zhī rù gǔ"
+        ],
+        "examples": [
+            "他的评论把她气得<span class='hnt'>火冒三丈<\/span><br>tāde pínglùn bǎ tā qìdé <span class='hnt'>huǒ mào sān zhàng<\/span><br>Она кипела от ярости от его замечаний<br>他顽固不化把我气得<span class='hnt'>火冒三丈<\/span><br>tā wángùbùhuà bǎwǒ qìdé <span class='hnt'>huǒmàosānzhàng<\/span><br>Его упрямство сводит меня с ума!",
+            "我很生气，<span class='hnt'>怒发冲冠<\/span><br>wǒ hěn shēngqì <span class='hnt'>nù fà chōng guān<\/span><br>Я ощетинился от злости",
+            "他<span class='hnt'>勃然大怒<\/span>，但后来自己就消气了<br>tā <span class='hnt'>bó rán dà nù<\/span> dàn hòulái zìjǐ jiù xiāoqì le<br>Его ярость была сильной, но она выгорела сама собой.",
+            "他拒绝接受选举结果，起身<span class='hnt'>怒气冲冲<\/span>地离开了会场<br>tā jùjué jiēshòu xuǎnjǔ jiéguǒ ， qǐshēn <span class='hnt'>nù qì chōng chōng<\/span> de líkāi le huìcháng<br>Отказавшись принять решение голосования, он встал и вылетел (в ярости) с собрания.",
+            "我<span class='hnt'>咬牙切齿<\/span>愤怒已极<br>wǒ <span class='hnt'>yǎo yá qiē chǐ<\/span> fènnù yǐjí<br>От ярости я скрежетал зубами",
+            "我对种族偏见<span class='hnt'>深恶痛绝<\/span><br>wǒ duì zhǒngzúpiānjiàn <span class='hnt'>shēn è tòng jué<\/span><br>Расовые предрассудки для меня — анафема.",
+            "他的绝对公正与<span class='hnt'>疾恶如仇<\/span>赢得了群众的信任和拥护<br>tā de juéduì gōngzhèng yǔ <span class='hnt'>jí è rú chóu<\/span> yíngdé le qúnzhòng de xìnrèn hé yōnghù<br>Его абсолютная справедливость и отвращение ко злу снискали ему доверие и поддержку масс.",
+            "在<span class='hnt'>恨之入骨<\/span>的冲动下，他把仇人杀了<br>zài <span class='hnt'>hèn zhī rù gǔ<\/span> de chōngdòng xià ， tā bǎ chóurén shā le<br>В порыве неистовствой ненависти он убил своего врага."
+        ]
+    },
+    {
+        "name": "Курица, петух",
+        "description": [
+            "Вставать с первыми петухами; быть усердным и дисциплинированным",
+            "Убить курицу, несущую золотые яйца; преследовать сиюминутные интересы",
+            "Пандемониум; даже курам и собакам не дают покоя; вызывают такую ​​полную неразбериху, что все начинают нервничать.",
+            "Упасть между двух стульев; курица улетела, а яйца в курятнике разбились.",
+            "Куриные перья и чесночная шелуха; мелочи; бесполезные вещи"
+        ],
+        "answer": [
+            "闻鸡起舞 <br> wén jī qǐ wǔ",
+            "杀鸡取卵 <br> shā jī qǔ luǎn",
+            "鸡犬不宁 <br> jī quǎn bù níng",
+            "鸡飞蛋打 <br> jī fēi dàn dǎ",
+            "鸡毛蒜皮 <br> jī máo suàn pí"
+        ],
+        "examples": [
+            "他有<span class='hnt'>闻鸡起舞<\/span>的精神,所以他进步快<br>Tā yǒu <span class='hnt'>wénjīqǐwǔ<\/span> de jīngshén, suǒyǐ tā jìnbù kuài<br>В его характере заложено вставать с первыми петухами, поэтому он быстро прогрессирует",
+            "旅游业的无序发展无异于<span class='hnt'>杀鸡取卵<\/span><br>lǚyóuyè de wúxù fāzhǎn wúyì yú <span class='hnt'>shājīqǔluǎn<\/span><br>Нерегулируемый туризм может убить курицу, несущую золотые яйца",
+            "不必为了这些小事弄得<span class='hnt'>鸡犬不宁<\/span><br>bùbì wèile zhèxiē xiǎoshì nòngde <span class='hnt'>jīquǎnbùníng<\/span><br>Не стоит из-за мелочей затевать переполох",
+            "<span class='hnt'>鸡飞蛋打<\/span>，一无所获<br><span class='hnt'>jīfēidàndǎ<\/span> yīwúsuǒhuò<br>Остаться ни с чем",
+            "她尽把时间浪费在<span class='hnt'>鸡毛蒜皮<\/span>的事上<br>tā jìn bǎ shíjiān làngfèi zài <span class='hnt'>jīmáosuànpí<\/span> de shì shang<br><br>Она тратит свое время на ерунду<br>我们尽忙着<span class='hnt'>鸡毛蒜皮<\/span>的东西<br>wǒmen jìn máng zhe <span class='hnt'>jīmáosuànpí<\/span> de dōngxi<br>Мы слишком заняты пустяками!"
+        ]
+    },
+    {
+        "name": "Лето, жара",
+        "description": [
+            "Быть мокрым от пота; весь в поту; покрыться потом",
+            "Жаркое\/палящее\/жгучее солнце",
+            "Солнце — огненный шар на ясном небе; солнце светит неистово",
+            "(о людях) покрываться потом; быть мокрым насквозь",
+            "Солнце светит нещадно",
+            "Летняя жара очень угнетающая.",
+            "Быть мокрым от пота; покрываться потом",
+            "Весь покрытый потом"
+        ],
+        "answer": [
+            "汗流浃背 <br> hàn liú jiā bèi",
+            "烈日当空 <br> liè rì dāng kōng",
+            "骄阳似火 <br> jiāo yáng sì huǒ",
+            "挥汗如雨 <br> huī hàn rú yǔ",
+            "烈日炎炎 <br> liè rì yán yán",
+            "暑气逼人 <br> shǔ qì bī rén",
+            "大汗淋漓 <br> dà hàn lín lí",
+            "满身是汗 <br> mǎn shēn shì hàn"
+        ],
+        "examples": [
+            "我们总是<span class='hnt'>汗流浃背<\/span>地工作<br>wǒmen zǒngshì <span class='hnt'>hàn liú jiā bèi<\/span> de gōngzuò<br>Мы всегда потеем на нашей работе.",
+            "<span class='hnt'>烈日当空<\/span>只不过是老天对我们意志的考验<br><span class='hnt'>liè rì dāng kōng<\/span> zhǐ buguò shì lǎotiān duì wǒmen yìzhì de kǎoyàn<br>Палящее солнце в небе — это всего лишь испытание нашей воли, посланное небесами.",
+            "这些天<span class='hnt'>骄阳似火<\/span>，要是偶尔有一阵微风吹来，那真是一种享受了,组词<br>Zhèxiē tiān <span class='hnt'>jiāo yáng sì huǒ<\/span>, yàoshi ǒu'ěr yǒu yīzhèn wéifēng chuī lái, nà zhēnshi yī zhǒng xiǎngshòule<br>Солнце в эти дни палит нещадно, и было бы очень приятно, если бы иногда дул ветерок.",
+            "当时灭火工作那样紧张,大家都是<span class='hnt'>挥汗如雨<\/span>,谁还能想那么多<br>Dāngshí mièhuǒ gōngzuò nàyàng jǐnzhāng, dàjiā dōu shì <span class='hnt'>huī hàn rú yǔ<\/span>, shéi hái néng xiǎng nàme duō<br>В то время пожаротушение было настолько интенсивным, что все обливались потом. Кто мог подумать?",
+            "<span class='hnt'>烈日炎炎<\/span>的热带岛屿<br><span class='hnt'>liè rì yán yán<\/span> de rèdài dǎoyǔ<br>Солнечный тропический остров",
+            "横跨大河的桥上已经<span class='hnt'>暑气逼人<\/span>了<br>héngkuà dà hé de qiáo shang yǐjīng <span class='hnt'>shǔ qì bī rén<\/span> le<br>На мосту через реку было очень жарко",
+            "我觉得<span class='hnt'>大汗淋漓<\/span>，头晕目眩<br>wǒ juéde <span class='hnt'>dà hàn lín lí<\/span> tóuyūn mùxuàn<br>Я был весь в поту, голова кружилась.",
+            "我<span class='hnt'>满身是汗<\/span>，不情愿地做到卡车里启动引擎<br>Wǒ <span class='hnt'>mǎn shēn shì hàn<\/span>, bù qíngyuàn de zuò dào kǎchē lǐ qǐdòng yǐnqíng<br>Весь вспотевший, я с неохотой сел в грузовик и завел двигатель."
+        ]
+    },
+    {
+        "name": "Лошадь и корова",
+        "description": [
+            "Совершить быструю поездку без остановки; лошадь никогда не перестает бежать.",
+            "Добиться мгновенного успеха; добиться успеха сразу по прибытии; быстро выполнить свою миссию; одержать немедленную победу",
+            "Случайно совершить ошибку; потерпеть неудачу; лошадь спотыкается",
+            "Назвать оленя лошадью; намеренно искажать факты",
+            "Скакать во главе; быть лидером; быть в первых рядах; мчаться вперед впереди других",
+            "Один волос из девяти бычьих шкур; капля в море; девять коров — один волос",
+            "Голова быка и морда лошади; дьяволы в облике животных; злые люди всех мастей",
+            "Злые люди всех мастей; монстры и демоны; силы зла в обществе.",
+            "Мелкий моросящий дождь; изморось"
+        ],
+        "answer": [
+            "马不停蹄 <br> mǎ bù tíng tí",
+            "马到成功 <br> mǎ dào chéng gōng",
+            "马失前蹄 <br> mǎ shī qián tí",
+            "指鹿为马 <br> zhǐ lù wéi mǎ",
+            "一马当先 <br> yī mǎ dāng xiān",
+            "九牛一毛 <br> jiǔ niú yī máo",
+            "牛头马面 <br> niú tóu mǎ miàn",
+            "牛鬼蛇神 <br> niú guǐ shé shén",
+            "牛毛细雨 <br> niú máo xì yǔ"
+        ],
+        "examples": [
+            "部队<span class='hnt'>马不停蹄<\/span>地赶到地震灾区<br>bùduì <span class='hnt'>mǎ bù tíng tí<\/span> de gǎndào dìzhèn zāiqū<br>Отряд устремился в район землетрясения без единой остановки<br>为了从离婚中恢复过来，我<span class='hnt'>马不停蹄<\/span>地投身于一系列的活动<br>wèile cóng líhūn zhōng huīfù guòlai wǒ <span class='hnt'>mǎ bù tíng tí<\/span> de tóushēn yú yīxìliè de huódòng<br>Чтобы оправиться от развода, я окунулась в водоворот событий.",
+            "那位老演员20年后卷土重来，<span class='hnt'>马到成功<\/span><br>nà wèi lǎo yǎnyuán 20 nián hòu juǎntǔchónglái <span class='hnt'>mǎ dào chéng gōng<\/span><br>Спустя 20 лет старый актер с большим успехом вернулся (на сцену)",
+            "谁没个<span class='hnt'>马失前蹄<\/span>的时候？<br>shéi méi gè <span class='hnt'>mǎ shī qián tí<\/span> de shíhou<br>У кого же не бывает неудач и ошибок?",
+            "<span class='hnt'>指鹿为马<\/span>”用来比喻故意颠倒黑白，混淆是非<br><span class='hnt'>zhǐ lù wéi mǎ<\/span> yònglái bǐyù gùyì diāndǎohēibái hùnxiáoshìfēi<br>Эта метафора описывает искажение фактов путем называния белого черным.",
+            "不管任务多么艰巨，她总是<span class='hnt'>一马当先<\/span>，抢挑重担<br>bùguǎn rènwù duōme jiānjù tā zǒngshì <span class='hnt'>yīmǎdāngxiān<\/span> qiǎng tiāo zhòngdàn<br>Какой бы сложной ни была задача, она всегда первой берет на себя тяжелую ответственность.<br>他的竞争对手<span class='hnt'>一马当先<\/span><br>tā de jìngzhēng duìshǒu <span class='hnt'>yīmǎdāngxiān<\/span><br>Его конкуренты вырвались вперед",
+            "与我们所需要的相比，我们筹集的资金简直是<span class='hnt'>九牛一毛<\/span><br>yǔ wǒmen suǒ xūyào de xiāngbǐ wǒmen chóují de zījīn jiǎnzhí shì <span class='hnt'>jiǔniúyīmáo<\/span><br>Сумма собранных денег была каплей в море по сравнению с тем, что нам было нужно.<br>同播出的实际开支相比较，她那点酬金不过是<span class='hnt'>九牛一毛<\/span><br>tóng bōchū de shíjì kāizhī xiāngbǐjiào tā nà diǎn chóujīn bùguò shì <span class='hnt'>jiǔniúyīmáo<\/span><br>Ее гонорар — капля в море по сравнению с реальной стоимостью трансляции.",
+            "搜罗到这么一大帮<span class='hnt'>牛头马面<\/span><br>sōuluó dào zhème yī dà bāng <span class='hnt'>niútóumǎmiàn<\/span><br>Собралась целая свора негодяев",
+            "社会上有很多<span class='hnt'>牛鬼蛇神<\/span><br>shèhuì shang yǒu hěn duō <span class='hnt'>niúguǐshéshén<\/span><br>В человеческом обществе полно чудовищ",
+            "夜是漆黑的，外面下着<span class='hnt'>牛毛细雨<\/span><br>yè shì qīhēi de wàimiàn xià zhe <span class='hnt'>niúmáoxìyǔ<\/span><br>Ночь была темной, и шел мелкий и непрерывный дождь."
+        ]
+    },
+    {
+        "name": "Мудрость, интеллект",
+        "description": [
+            "быть эрудированным и хорошо информированным; иметь обширные знания о вещах как древних, так и современных",
+            "предсказывать как пророк; предвидеть с божественной точностью",
+            "мудрый и находчивый; хитрить",
+            "получить глубокое понимание чего-либо; достичь мастерства посредством всестороннего изучения предмета",
+            "хорошо разбираться в китайской и западной культурах, иметь глубокие знания как западной, так и традиционной китайской медицины",
+            "быть полным ума; полон таланта",
+            "выдающийся; стоять над толпой",
+            "обширный и глубокий",
+            "извлекать выгоду из взаимного обсуждения; опираясь на коллективный разум впитывать все полезные идеи",
+            "делать выводы о других явлениях из одного случая; сделать вывод о других вещах из одного факта"
+        ],
+        "answer": [
+            "博古通今 <br> bó gǔ tōng",
+            "料事如神 <br> liào shì rú shén",
+            "足智多谋 <br> zú zhì duō móu",
+            "融会贯通 <br> róng huì guàn tōng",
+            "学贯中西 <br> xué guàn zhōng xī",
+            "才华横溢 <br> cái huá héng yì",
+            "出类拔萃 <br> chū lèi bá cuì",
+            "博大精深 <br> bó dà jīng shēn",
+            "集思广益 <br> jí sī guǎng yì",
+            "举一反三 <br> jǔ yī fǎn sān"
+        ],
+        "examples": [
+            "<span class='hnt'>博古通今<\/span>的专家<br><span class='hnt'>bó gǔ tōng jīn<\/span> de zhuānjiā<br>эрудированный и информированный специалист",
+            "我又不能<span class='hnt'>料事如神<\/span>，总不免要吃点小亏<br>wǒ yòu bùnéng <span class='hnt'>liào shì rús hén<\/span> zǒng bùmiǎn yào chīdiǎn xiǎokuī<br>Я не обладаю божественным провидением, поэтому мне не избежать небольших потерь",
+            "这些妇女坚强勇敢，<span class='hnt'>足智多谋<\/span><br>zhèxiē fùnǚ jiānqiáng yǒnggǎn <span class='hnt'>zú zhì duō móu<\/span><br>Эти женщины были сильными, смелыми и находчивыми",
+            "一个好的建筑师往往<span class='hnt'>融会贯通<\/span>，富有创造性<br>yīgè hǎode jiànzhùshī wǎngwǎng <span class='hnt'>róng huì guàn tōng<\/span> fùyǒu chuàngzàoxìng<br>Хороший архитектор всегда достигает мастерства посредством всестороннего изучения предмета и творческого подхода",
+            "他<span class='hnt'>学贯中西<\/span>，博古通今，在诗歌、学术研究以及翻译三个领域成就斐然<br>tā <span class='hnt'>xué guàn zhōng xī<\/span> bógǔtōngjīn zài shīgē xuéshù yánjiū yǐjí fānyì sāngè lǐngyù chéngjiù fěirán<br>Расширив свои знания и охватив как Запад, так и Восток, а также древние и современные знания, он добился блестящих успехов в области поэзии, академических исследований и перевода",
+            "他是一个<span class='hnt'>才华横溢<\/span>的科学家<br>tā shì yīgè <span class='hnt'>cái huá héng yì<\/span> de kēxuéjiā<br>Он блестящий учёный",
+            "与大多数的同代作家相比，狄更斯更为<span class='hnt'>出类拔萃<\/span><br>yù dàduōshù de tóngdài zuòjiā xiāngbǐ dígēngsī gèngwéi <span class='hnt'>chū lèi bá cuì<\/span><br>В сравнении с большинством его современников Диккенс относился совсем к другому уровню писателей",
+            "中华传统文化<span class='hnt'>博大精深<\/span><br>zhōnghuá chuántǒng wénhuà <span class='hnt'>bó dà jīng shēn<\/span><br>Традиционная китайская культура обширна и глубока",
+            "只有走群众路线，<span class='hnt'>集思广益<\/span>，才能把工作做好<br>zhǐyǒu zǒu qúnzhònglùxiàn <span class='hnt'>jí sī guǎng yì<\/span> cáinéng bǎ gōngzuò zuòhǎo<br>Только следуя линии масс и прислушиваясь ко всем полезным мнениям, мы сможем добиться успеха.",
+            "在学习上要学会<span class='hnt'>举一反三<\/span>，触类旁通<br>zài xuéxí shang yào xuéhuì <span class='hnt'>jǔ yī fǎn sān<\/span> chùlèipángtōng<br>Старайтесь учиться по аналогии и судить о целом по частям."
+        ]
+    },
+    {
+        "name": "Навыки письма и искусства",
+        "description": [
+            "(о штрихах в каллиграфии) Энергичный и изящный; пишущая кисть движется подобно драконам и змеям; хороший почерк",
+            "(эссе и т. п.) Течь гладко; образовывать связное целое; идти без сучка и задоринки",
+            "Блестящее перо; блестящий стиль письма; способность к изысканному письму",
+            "Быть реалистичным и полным жизненных сил; казаться живым"
+        ],
+        "answer": [
+            "笔走龙蛇 <br> bǐ zǒu lóng shé",
+            "一气呵成 <br> yī qì hē chéng",
+            "生花妙笔 <br> shēng huā miào bǐ",
+            "栩栩如生 <br> xǔ xǔ rú shēng"
+        ],
+        "examples": [
+            "当今学毛笔字的人已很少,<span class='hnt'>笔走龙蛇<\/span>的书法家更不多见<br>Dāngjīn xué máobǐzì de rén yǐ hěnshǎo, <span class='hnt'>bǐ zǒu lóng shé<\/span> de shūfǎjiā gèng bùduō jiàn<br>В настоящее время очень мало людей, обучающихся каллиграфии, и еще меньше каллиграфов, умеющих изящно работать кистью.",
+            "她写作文往往<span class='hnt'>一气呵成<\/span><br>tā xiě zuòwén wǎngwǎng <span class='hnt'>yī q hē chéng<\/span><br>Она часто пишет свои сочинения на одном дыхании.",
+            "许多文学珍品出自他的<span class='hnt'>生花妙笔<\/span><br>xǔduō wénxué zhēnpǐn chū zì tā de <span class='hnt'>shēnghuāmiàobǐ<\/span><br>Из под его искусного пера вышло множество литературных шедевров",
+            "<span class='hnt'>栩栩如生<\/span>的描述<br><span class='hnt'>xǔ xǔ rú shēng<\/span> de miáoshù<br>Живое повествование<br>塑像做得<span class='hnt'>栩栩如生<\/span><br>sùxiàng zuòde <span class='hnt'>xǔ xǔ rú shēng<\/span><br>Статуя словно живая<br>这幅画像<span class='hnt'>栩栩如生<\/span><br>zhè fú huà xiàng <span class='hnt'>xǔ xǔ rú shēng<\/span><br>Этот портрет очень реалистичен"
+        ]
+    },
+    {
+        "name": "Направление",
+        "description": [
+            "Продвигаться вперед волна за волной; продвигаться вперед и заполнять брешь, оставленную павшими товарищами; сражаться неустанно",
+            "Использовать внутреннюю помощь при нападении извне",
+            "Идти на юг, направляя колесницу на север; действовать в направлении, противоположном своей цели",
+            "Осмотреться; взглянуть направо и налево",
+            "Бегать суетливо; бегать туда-сюда (в поисках работы, зарабатывая на жизнь, пробуя свои силы в чем-либо и т. п.)"
+        ],
+        "answer": [
+            "前赴后继 <br> qián fù hòu jì",
+            "里应外合 <br> lǐ yìng wài hé",
+            "南辕北辙 <br> nán yuán běi zhé",
+            "左顾右盼 <br> zuǒ gù yòu pàn",
+            "东奔西走 <br> dōng bēn xī zǒu"
+        ],
+        "examples": [
+            "此后，非洲人民<span class='hnt'>前赴后继<\/span>，不断掀起反殖民主义斗争的浪潮<br>cǐhòu fēizhōu rénmín <span class='hnt'>qiánfùhòujì<\/span> bùduàn xiānqǐ fǎn zhímínzhǔyì dòuzhēng de làngcháo<br>С тех пор африканский народ, наступая волна за волной, начинал одну борьбу против колониализма за другой.<br>在革命战争年代，他们<span class='hnt'>前赴后继<\/span>地为革命的胜利而英勇斗争<br>zài gémìng zhànzhēng niándài tāmen <span class='hnt'>qiánfùhòujì<\/span> de wèi gémìng de shènglì ér yīngyǒng dòuzhēng<br>В годы Войны за независимость они доблестно сражались за победу революции.",
+            "里应外合捣毁匪巢<br>lǐyìngwàihé dǎohuǐ fěicháo<br>использовать внутреннюю помощь для атаки на логово бандитов<br>这起抢劫一定是<span class='hnt'>里应外合<\/span><br>zhè qǐ qiǎngjié yīdìng shì <span class='hnt'>lǐyìngwàihé<\/span><br>Кто-то внутри, должно быть, помог совершить ограбление.<br>他们<span class='hnt'>里应外合<\/span>，把时局搞得乌烟瘴气<br>tāmen <span class='hnt'>lǐyìngwàihé<\/span> bǎ shíjú gǎo de wūyānzhàngqì<br>Работая в сговоре, один изнутри, другой извне, они создали хаос.",
+            "两人在创作方法上<span class='hnt'>南辕北辙<\/span><br>liǎng rén zài chuàngzuò fāngfǎ shang <span class='hnt'>nányuánběizhé<\/span><br>Разница в творческих подходах у этих двух людей колоссальна.<br>在这个问题上，发达国家和发展中国家的立场泾渭分明，观点亦可谓<span class='hnt'>南辕北辙<\/span><br>zài zhè ge wèntí shang fādá guójiā hé fāzhǎnzhōng guójiā de lìchǎng jīngwèifēnmíng guāndiǎn yì kěwèi <span class='hnt'>nányuánběizhé<\/span><br>В этом вопросе как развитые, так и развивающиеся страны придерживаются совершенно разных точек зрения, которые можно даже назвать диаметрально противоположными<br>",
+            "大约有四十多个敌人<span class='hnt'>左顾右盼<\/span>地缓慢前进<br>dàyuē yǒu sìshí duō gè dírén <span class='hnt'>zuǒgùyòupàn<\/span> de huǎnmàn qiánjìn<br>Около сорока врагов медленно приближались, настороженно оглядываясь направо и налево.<br>不准<span class='hnt'>左顾右盼<\/span>！<br>bùzhǔn <span class='hnt'>zuǒgùyòupàn<\/span><br>Не глазеть по сторонам!",
+            "这个采购员天天为准备材料<span class='hnt'>东奔西走<\/span><br>zhè ge cǎigòuyuán tiāntiān wèi zhǔnbèi cáiliào <span class='hnt'>dōngbēnxīzǒu<\/span><br>Агент по закупкам ежедневно оббегает все вокруг, чтобы подготовить материалы.<br><span class='hnt'>东奔西走<\/span>的外交生涯<br><span class='hnt'>dōngbēnxīzǒu<\/span> de wàijiāo shēngyá<br>Челночная дипломатическая карьера"
+        ]
+    },
+    {
+        "name": "Насекомые",
+        "description": [
+            "Как мотылек, летящий в пламя; навлечь на себя гибель; искать свою собственную погибель.",
+            "Выскользнуть из затруднительного положения, как цикада, сбрасывающая кожу; спастись хитрым маневрированием.",
+            "Красивые брови и белые зубы; милая юная девушка",
+            "Грызть как шелкопряд, или глотать как кит; захватывать территорию другой страны путем постепенного вторжения или массовой аннексии; аннексировать и посягнуть на (территорию другой страны)",
+            "Словно стрекоза, скользящая над поверхностью воды; едва прикоснуться к чему-либо, не вдаваясь в детали",
+            "Когда богомол пытается помешать колеснице — переоценить себя и попытаться сдержать превосходящую силу",
+            "Нить паука и след лошади – подсказки; следы",
+            "Жажда продвижения вперед, не замечая опасности сзади; как богомол преследует цикадку, не подозревая об иволге позади"
+        ],
+        "answer": [
+            "飞蛾扑火 <br> fēi é pū huǒ",
+            "金蝉脱壳 <br> jīn chán tuō qiào",
+            "蛾眉皓齒 <br> é méi hào chǐ",
+            "蚕食鲸吞 <br> cán shí jīng tūn",
+            "蜻蜓点水 <br> qīng tíng diǎn shuǐ",
+            "螳臂挡车 <br> táng bì dǎng chē",
+            "蛛丝马迹 <br> zhū sī mǎ jì",
+            "螳螂捕蝉 <br> táng láng bǔ chán <br>полная версия идиомы<br>螳螂捕蝉，黄雀在后<br>táng láng bǔ chán, huáng què zài hòu"
+        ],
+        "examples": [
+            "<span class='hnt'>飞蛾扑火<\/span>，自取灭亡<br><span class='hnt'>fēi é pū huǒ<\/span> zìqǔmièwáng<br>Когда мотылёк летает вокруг пламени, он сгорает заживо. Ищут свою собственную погибель, как мотыльки, летящие в огонь.",
+            "这是经典的<span class='hnt'>金蝉脱壳<\/span><br>zhè shì jīngdiǎn de <span class='hnt'>jīn chán tuō qiào<\/span><br>Это классический обманный выпад и парирование удара.",
+            "汉·司马相如《美人赋》：“臣之东邻，有一女子，云发丰艳，<span class='hnt'>蛾眉皓齿<\/span><br>hàn · sīmǎ xiāngrú 《 měirénfù 》： chén zhī dōng lín ， yǒu yī nǚ zǐ ， yún fā fēng yàn ， <span class='hnt'>é méi hào chǐ<\/span><br>Сыма Сянжу из династии Хань написал в «Оде красивой женщине»: «Моя соседка на востоке — женщина с густыми облачными волосами, яркими бровями и белыми зубами».",
+            "第二次世界大战时,纳粹德国曾<span class='hnt'>蚕食鲸吞<\/span>了大片非日耳曼民族的土地<br>dì èrcì shìjiè dàzhàn shí , nàcuì déguó ceng <span class='hnt'>cán shí jīng tūn<\/span> le dàpiàn fēi rìěrmàn mínzú de tǔdì<br>Во время Второй мировой войны нацистская Германия захватила обширные участки негерманских земель.",
+            "做调查工作不能<span class='hnt'>蜻蜓点水<\/span>, 要深入实际<br>Zuò diàochá gōngzuò bù néng <span class='hnt'>qīng tíng diǎn shuǐ<\/span>, yào shēnrù shíjì.<br>Чтобы провести расследование, нужно глубоко вникать в суть дела, а не скользить по поверхности.",
+            "硬要违抗税务局,那岂不是<span class='hnt'>螳臂挡车<\/span>?<br>yìngyào wéikàng shuìwùjú , nà qǐ bùshì <span class='hnt'>táng bì dǎng chē<\/span><br>Продолжать конфронтацию с налоговой это все равно, что пытаться становить поезд голыми руками, не так ли?",
+            "此案有<span class='hnt'>蛛丝马迹<\/span>可寻<br>cǐ àn yǒu <span class='hnt'>zhū sī mǎ jì<\/span> kěxún<br>В этом деле есть улики.",
+            "一条小鱼吞下了小虾,却不知<span class='hnt'>螳螂捕蝉<\/span>,黄雀在后,一只翠鸟正向它冲下来<br>yī tiáo xiǎoyú tūnxià le xiǎoxiā , què bùzhī <span class='hnt'>táng láng bǔ chán<\/span> , huángquèzàihòu , yīzhī cuìniǎo zhèng xiàng tā chōngxiàlái<br>Маленькая рыбка проглотила маленькую креветку, но она не знала скрытой угрозы, что к ней мчится зимородок."
+        ]
+    },
+    {
+        "name": "Осень, урожай",
+        "description": [
+            "Чарующий осенний пейзаж",
+            "Прохладный осенний бриз",
+            "Обильный урожай всех культур; урожай пяти злаков был обильным",
+            "Быть отягощённым плодами; достичь больших успехов; бесчисленных великих достижений"
+        ],
+        "answer": [
+            "秋色宜人 <br> qiū sè yí rén",
+            "秋风送爽 <br> qiū fēng sòng shuǎng",
+            "五谷丰登 <br> wǔ gǔ fēng dēng",
+            "硕果累累 <br> shuò guǒ lěi lěi"
+        ],
+        "examples": [
+            "开车行驶在<span class='hnt'>秋色宜人<\/span>的盘山路上<br>kāichē xíngshǐ zài <span class='hnt'>qiū sè yí rén<\/span> de pánshān lù shàng<br>Поездка по извилистой горной дороге с приятными осенними красками",
+            "<span class='hnt'>秋风送爽<\/span>，白杨树的叶子一片片的飘落下来，好似一只只金蝴蝶，在空中翩翩起舞。随后在地上铺了一层金黄色的地毯<br><span class='hnt'>qiū fēng sòng shuǎng<\/span> ， báiyángshù de yèzǐ yīpiànpiàn de piāoluò xiàlái ， hǎosì yīzhīzhī jīn húdié ， zài kōng zhōng piānpiān qǐwǔ 。 suíhòu zài dì shàng pū le yī céng jīnhuángsè de dìtǎn<br>Осенний бриз приносит прохладу, и листья тополей падают один за другим, словно золотые бабочки, танцующие в воздухе. Затем они расстилаются на земле слоем золотого ковра.",
+            "水利工程完成后,我们乡里就会<span class='hnt'>五谷丰登<\/span>,年年有余<br>shuǐlì gōngchéng wánchéng hòu , wǒménxiāng lǐ jiù huì <span class='hnt'>wǔ gǔ fēng dēng<\/span> , niánniányǒuyú<br>После завершения проекта по охране водных ресурсов в нашей деревне каждый год будет хороший урожай и изобилие воды..",
+            "总的说来，这四部著作<span class='hnt'>硕果累累<\/span><br>zǒng de shuō lai zhè sì bù zhùzuò <span class='hnt'>shuò guǒ lěi lěi<\/span><br>В целом эти четыре тома представляют собой большое достижение."
+        ]
+    },
+    {
+        "name": "Паника, страх",
+        "description": [
+            "Сильно напуганный человек словно птица, которая шарахается при виде лука",
+            "Быть как на иголках; испытывать сильное беспокойство или страх",
+            "Быть в состоянии паники; быть в растерянности",
+            "Содрогаться от страха; быть охваченным паникой; быть в ужасе"
+        ],
+        "answer": [
+            "惊弓之鸟 <br> jīng gōng zhī niǎo",
+            "提心吊胆 <br> tí xīn diào dǎn",
+            "惊惶失措 <br> jīng huáng shī cuò",
+            "惊恐万状 <br> jīng kǒng wàn zhuàng"
+        ],
+        "examples": [
+            "投资者似乎已成为<span class='hnt'>惊弓之鸟<\/span>，任何风吹草动都会成为他们逃离的依据<br>tóuzīzhě sìhū yǐ chéngwéi <span class='hnt'>jīng gōng zhī niǎo<\/span> rènhé fēngchuīcǎodòng dōu huì chéngwéi tāmen táolí de yījù<br>Инвесторы, похоже, напуганы, поэтому любой признак неприятностей станет основанием для их бегства.",
+            "他对考试结果感到<span class='hnt'>提心吊胆<\/span><br>tā duì kǎoshì jiéguǒ gǎndào <span class='hnt'>tí xīn diào dǎn<\/span><br>Он был в напряжении из-за результатов экзамена.",
+            "一些专家强调说没有必要<span class='hnt'>惊惶失措<\/span><br>yīxiē zhuānjiā qiángdiào shuō méiyǒu bìyào <span class='hnt'>jīng huáng shī cuò<\/span><br>Некоторые эксперты подчеркнули, что поводов для паники нет.",
+            "洪水到来的时候，我们<span class='hnt'>惊恐万状<\/span><br>hóngshuǐ dàolái de shíhou wǒmen <span class='hnt'>jīng kǒng wàn zhuàng<\/span><br>Паника охватила нас когда началось наводнение."
+        ]
+    },
+    {
+        "name": "Помощь, содействие",
+        "description": [
+            "Находить удовольствие в помощи другим; счастье заключается в оказании помощи другим",
+            "Всемерно; скрупулезно (о внимании, влиянии) вникать всюду; быть внимательным вплоть до самых незначительных деталей",
+            "Заботиться с большой заботой; проявлять всевозможное внимание к",
+            "Сдерживать сильных и помогать слабым",
+            "Быть патриотом общества; быть ревностным в деле общественного благосостояния; быть готовым отстаивать справедливость."
+        ],
+        "answer": [
+            "助人为乐 <br> zhù rén wéi lè",
+            "无微不至 <br> wú wēi bù zhì",
+            "体贴入微 <br> tǐ tiē rù wēi",
+            "抑强扶弱 <br> yì qiáng fú ruò",
+            "急公好义 <br> jí gōng hào yì"
+        ],
+        "examples": [
+            "我们要在青少年中大力提倡勤奋学习、<span class='hnt'>助人为乐<\/span>的革命风尚<br>wǒmen yào zài qīngshàonián zhōng dàlì tíchàng qínfèn xuéxí <span class='hnt'>zhùrénwéilè<\/span> de gémìng fēngshàng<br>Мы должны упорно трудиться, чтобы воспитать в молодых людях революционный стиль усердного обучения и нахождения удовольствия в помощи другим.<br><span class='hnt'>助人为乐<\/span>的举止<br><span class='hnt'>zhùrénwéilè<\/span> de jǔzhǐ<br>Действие во благо общества",
+            "他对老婆的体贴<span class='hnt'>无微不至<\/span><br>tā duì lǎopo de tǐtiē <span class='hnt'>wúwēibùzhì<\/span><br>Он очень внимателен к своей жене<br><span class='hnt'>无微不至<\/span>的关爱<br><span class='hnt'>wúwēibùzhì<\/span> de guānài<br>Пристальная забота",
+            "你真是<span class='hnt'>体贴入微<\/span>呀<br>nǐ zhēn shi <span class='hnt'>tǐtiērùwēi<\/span> ya<br>Вы были очень любезны.",
+            "大勇者是<span class='hnt'>抑强扶弱<\/span>维护正义铲除不平阻止杀戮消弭战争<br>Dà yǒngzhě shì <span class='hnt'>yì qiáng fú ruò<\/span> wéihù zhèngyì chǎnchú bùpíng zǔzhǐ shālù xiāomǐ zhànzhēng<br>Великий герой — это тот, кто сдерживает сильных, помогает слабым, отстаивает справедливость, искореняя несправедливость, прекращает убийства и прекращает войны.",
+            "<span class='hnt'>急公好义<\/span>之人<br><span class='hnt'>jígōnghàoyì<\/span> zhī rén<br>Полезный человек<br>他向来<span class='hnt'>急公好义<\/span>，为社区办了很多好事<br>tā xiàng lái <span class='hnt'>jígōnghàoyì<\/span> wèi shèqū bàn le hěnduō hǎoshì<br>Он всегда был патриотом и сделал много хорошего для общества."
+        ]
+    },
+    {
+        "name": "Птицы",
+        "description": [
+            "Седые волосы и румяный цвет лица - здоровье в старости",
+            "Как журавль среди кур; намного выше обычного<br>явно превосходить",
+            "Взволнованно аплодировать; ликующий",
+            "Ворона и павлин не издают ни звука; абсолютная тишина; ни одного голоса не слышно",
+            "Легендарная птица Рух пролетает десять тысяч миль; блестящие перспективы на будущее",
+            "Вздох ветра и зов журавля; иносказательно - впадать в панику при малейшем движении; нервничать",
+            "Куриная кожа и седые волосы; быть в преклонном возрасте"
+        ],
+        "answer": [
+            "鹤发童颜 <br> hè fà tóng yán",
+            "鹤立鸡群 <br> hè lì jī qún",
+            "欢呼雀跃 <br> huān hū què yuè",
+            "鸦雀无声 <br> yā què wú shēng",
+            "鹏程万里 <br> péng chéng wàn lǐ",
+            "风声鹤唳 <br> fēng shēng hè lì",
+            "鸡皮鹤发 <br> jī pí hè fā"
+        ],
+        "examples": [
+            "我爷爷是位<span class='hnt'>鹤发童颜<\/span>的矍铄老人<br>wǒ yéyé shì wèi <span class='hnt'>hè fā tóng yán<\/span> de juéshuò lǎorén<br> Мой дед здоровый и крепкий бодряк",
+            "丹麦人所受的教育是在人群中不要显得<span class='hnt'>鹤立鸡群<\/span><br>dānmàirén suǒshòude jiàoyù shì zài rénqúnzhōng bùyào xiǎndé <span class='hnt'>hè lì jī qún<\/span><br> Датчан учат, что не нужно слишком выделятся из толпы",
+            "一小时以后，营救船又在雾中出现，村民们<span class='hnt'>欢呼雀跃<\/span>地跑去迎接<br> yī xiǎoshí yǐhòu ， yíngjiùchuán yòu zài wù zhōng chūxiàn ， cūnmínmén <span class='hnt'>huān hū què yuè<\/span> dì pǎoqù yíngjiē<br>Час спустя спасательная лодка снова появилась в тумане, и ликующие жители деревни побежали ее приветствовать.",
+            "突然一切都变得<span class='hnt'>鸦雀无声<\/span><br>tūrán yīqiēdoū biàndé <span class='hnt'>yā què wú shēng<\/span><br>Внезапно все стихло",
+            "祝你新年快乐，<span class='hnt'>鹏程万里<\/span>！<br>zhù nǐ xīnnián kuàilè ， <span class='hnt'>péng chéng wàn lǐ<\/span><br>Желаю вам счастливого Нового года и многообещающего будущего!",
+            "犯了罪的人总是感到<span class='hnt'>风声鹤唳<\/span><br>fàn le zuì de rén zǒngshì gǎndào <span class='hnt'>fēng shēng hè lì<\/span><br>Виновный человек чует опасность в каждом звуке.",
+            "现代科技使每个人延长生命，但活愈老，长得愈老，<span class='hnt'>鸡皮鹤发<\/span>不是别人观感问题，而是妳的自我认同问题<br>xiàndài kējì shǐ měigèrén yáncháng shēngmìng ， dàn huó yù lǎo ， cháng dé yù lǎo ， <span class='hnt'>jī pí hè fā<\/span> bùshì biérén guāngǎn wèntí ， érshì tade zìwǒ rèntóng wèntí<br>Современная наука и технология позволяют каждому прожить долгую жизнь, но мы все равно стареем. Иметь куриную кожу и седые волосы – это проблема не только в том как вас воспринимают другие, но и вашей самооценке"
+        ]
+    },
+    {
+        "name": "Размышления",
+        "description": [
+            "Обдумывать с разных сторон; прокручивать в голове; размышлять про себя",
+            "Тщательное рассмотрение; тщательное обдумывание; пережевывание жвачки",
+            "Долго и упорно думать; ломать голову",
+            "Уйти в полёты фантазии; дать волю глупым фантазиям",
+            "Мечтать о чем-то хорошем; глупые и фантастические идеи; иллюзии",
+            "Призвать на помощь все способности ума."
+        ],
+        "answer": [
+            "左思右想 <br> zuǒ sī yòu xiǎng",
+            "深思熟虑 <br> shēn sī shú lǜ",
+            "苦思冥想 <br> kǔ sī míng xiǎng",
+            "胡思乱想 <br> hú sī luàn xiǎng",
+            "痴心妄想 <br> chī xīn wàng xiǎng",
+            "绞尽脑汁 <br> jiǎo jìn nǎo zhī"
+        ],
+        "examples": [
+            "她<span class='hnt'>左思右想<\/span>，总也理不出个头绪<br>tā <span class='hnt'>zuǒsīyòuxiǎng<\/span> zǒng yě lǐ bù chū gè tóuxù<br>Ей не удалось разобраться в ситуации, хотя она снова и снова обдумывала этот вопрос.",
+            "经过<span class='hnt'>深思熟虑<\/span>，我决定马上采取行动<br>jīngguò <span class='hnt'>shēnsīshúlǜ<\/span> wǒ juédìng mǎshàng cǎiqǔ xíngdòng<br>После глубоких раздумий я решил действовать немедленно.",
+            "他<span class='hnt'>苦思冥想<\/span>了半天，但还是拿不出什么主意来<br>tā <span class='hnt'>kǔsīmíngxiǎng<\/span> le bàntiān dàn háishi nábùchū shénme zhǔyi lái<br>Он долго ломал голову, но не мог придумать ни одной идеи<br>她表现出一种<span class='hnt'>苦思冥想<\/span>的样子<br>tā biǎoxiàn chū yīzhǒng <span class='hnt'>kǔsīmíngxiǎng<\/span> de yàngzi<br>У нее был задумчивый вид",
+            "你不要整天<span class='hnt'>胡思乱想<\/span>，应该踏踏实实地做点儿事情<br>nǐ bùyào zhěngtiān <span class='hnt'>húsīluànxiǎng<\/span> yīnggāi tātāshíshí de zuò diǎn r shìqing<br>Вам следует быть приземленным и заняться какой-нибудь работой, а не предаваться диким фантазиям целый день",
+            "别再<span class='hnt'>痴心妄想<\/span>了，讲点现实的吧<br>bié zài <span class='hnt'>chīxīnwàngxiǎng<\/span> le jiǎng diǎn xiànshí de ba<br>Давайте отбросим мечты и поговорим о реальности.",
+            "我们<span class='hnt'>绞尽脑汁<\/span>寻找解决问题的办法<br>wǒmen <span class='hnt'>jiǎojìnnǎozhī<\/span> xúnzhǎo jiějué wèntí de bànfǎ<br>Мы направили наши умы на поиск решения нашей проблемы."
+        ]
+    },
+    {
+        "name": "Сотрудничество, взаимодействие",
+        "description": [
+            "Все люди одного сердца и одного ума; все объединены одной целью",
+            "Единство — сила; воля многих — грозная сила; единство воли — неприступная крепость.",
+            "Разделять чьи-то амбиции и взгляды на жизнь; быть в одном лагере; быть единомышленником",
+            "Работать сообща, с единым сердцем; быть едиными и работать сообща; работать сообща, единодушно (в трудные времена)",
+            "Держаться вместе с кем-либо в жизни и смерти.",
+            "Вместе преодолевать трудности и горе",
+            "Быть преданным друзьям и другим людям всем сердцем и душой; относиться друг к другу искренне.",
+            "Прилагать согласованные усилия; бытьт едины в своих чувствах; держаться вместе",
+            "Иметь одно сердце и один ум; посвятить себя одному делу всем сердцем и душой"
+        ],
+        "answer": [
+            "万众一心 <br> wàn zhòng yī xīn",
+            "众志成城 <br> zhòng zhì chéng chéng",
+            "志同道合 <br> zhì tóng dào hé",
+            "和衷共济 <br> hé zhōng gòng jì",
+            "生死相依 <br> shēng sǐ xiāng yī",
+            "风雨同舟 <br> fēng yǔ tóng zhōu",
+            "肝胆相照 <br> gān dǎn xiāng zhào",
+            "齐心协力 <br> qí xīn xié lì",
+            "同心同德 <br> tóng xīn tóng dé"
+        ],
+        "examples": [
+            "当时我们<span class='hnt'>万众一心<\/span>，而现在我们同样需要<span class='hnt'>万众一心<\/span><br>dāngshí wǒmen <span class='hnt'>wànzhòngyīxīn<\/span> ér xiànzài wǒmen tóngyàng xūyào <span class='hnt'>wànzhòngyīxīn<\/span><br>Мы были едины, но и сейчас нам это очень нужно.",
+            "中国人民<span class='hnt'>众志成城<\/span>，为建设和谐社会而努力奋斗<br>zhōngguó rénmín <span class='hnt'>zhòngzhìchéngchéng<\/span> wèi jiànshè héxié shèhuì ér nǔlì fèndòu<brf>Китайский народ един в своих усилиях по построению гармоничного общества<br><span class='hnt'>众志成城<\/span>的精神<br><span class='hnt'>zhòngzhìchéngchéng<\/span> de jīngshén<br>Дух всеобщего единства",
+            "两人<span class='hnt'>志同道合<\/span>，谈得投机，只恨相见之晚<br>liǎngrén <span class='hnt'>zhìtóngdàohé<\/span> tán de tóujī zhǐ hèn xiāngjiàn zhī wǎn<br>Имея одинаковые интересы, они очень приятно побеседовали. Они только жалели, что не встретились раньше.<br>该组织成员间产生了<span class='hnt'>志同道合<\/span>的凝聚力<br>gāi zǔzhī chéngyuán jiān chǎnshēng le <span class='hnt'>zhìtóngdàohé<\/span> de níngjùlì<br>Между членами группы устанавливаются узы симпатии<br><span class='hnt'>志同道合<\/span>的情侣<br><span class='hnt'>zhìtóngdàohé<\/span> de qínglǚ<br>Парочка с общими интересами",
+            "处境越是困难，大家就越应该<span class='hnt'>和衷共济<\/span>，度过难关<br>chǔjìng yuè shì kùnnán, dàjiā jiù yuè yīnggāi <span class='hnt'>hézhōnggòngjì<\/span>, dùguò nánguān<br>Чем сложнее ситуация, тем больше мы должны работать сообща, чтобы преодолеть трудности",
+            "他们俩是<span class='hnt'>生死相依<\/span>,患难与共的好朋友<br>tāmen liǎ shì <span class='hnt'>shēngsǐxiāngyī<\/span>, huànnànyǔgòng de hǎo péngyǒu<br>Эти двое — хорошие друзья, опирающиеся друг на друга в жизни и смерти и делящие радость и горе.",
+            "夫妻两人<span class='hnt'>风雨同舟<\/span>50年<br>fūqī liǎngrén <span class='hnt'>fēngyǔtóngzhōu<\/span> 50 nián<br>Пара прошла вместе через бури и невзгоды на протяжении пятидесяти лет.",
+            "你对我有情有义，<span class='hnt'>肝胆相照<\/span><br>nǐ duì wǒ yǒuqíngyǒuyì <span class='hnt'>gāndǎnxiāngzhào<\/span><br>Ты предан мне всем сердцем и душой",
+            "我们<span class='hnt'>齐心协力<\/span>地克服了那个难关<br>wǒmen <span class='hnt'>qíxīnxiélì<\/span> de kèfú le nà ge nánguān<br>Мы объединились, чтобы преодолеть трудности<br><span class='hnt'>齐心协力<\/span>地工作<br><span class='hnt'>qíxīnxiélì<\/span> de gōngzuò<br>Работать с единодушием",
+            "广大军民<span class='hnt'>同心同德<\/span>，坚决击败入侵者<br>guǎngdà jūnmín <span class='hnt'>tóngxīntóngdé<\/span> jiānjué jībài rùqīnzhě<br>Широкие массы народа и солдат боролись стойко, единым сердцем и единым разумом, чтобы победить агрессоров<br>为了显示和领袖的<span class='hnt'>同心同德<\/span>，支持者们希望明天举行游行<br>wèi le xiǎnshì hé lǐngxiù de <span class='hnt'>tóngxīntóngdé<\/span> zhīchízhěmen xīwàng míngtiān jǔxíng yóuxíng<br>Сторонники хотят выйти завтра на марш, чтобы продемонстрировать солидарность со своими лидерами"
+        ]
+    },
+    {
+        "name": "Срочность, неотложность",
+        "description": [
+            "Висеть на волоске, момент неминуемой опасности",
+            "Не терпеть отлагательств; требовать немедленного внимания; быть очень срочным",
+            "Быть нетерпеливым; не в силах сдержаться; слишком нетерпелив, чтобы ждать; очень хотеть что-то сделать",
+            "самый срочный; обычно в отношении почтовых или телеграфных отправлений",
+            "Дословно: Огонь опаляет брови — отчаянное положение; в решающий момент",
+            "Насущно, как огонь, опаляющий брови, чрезвычайно срочно"
+        ],
+        "answer": [
+            "千钧一发 <br> qiān jūn yī fà",
+            "刻不容缓 <br> kè bù róng huǎn",
+            "迫不及待 <br> pò bù jí dài",
+            "十万火急 <br> shí wàn huǒ jí",
+            "火烧眉毛 <br> huǒ shāo méi máo",
+            "燃眉之急 <br> rán méi zhī jí"
+        ],
+        "examples": [
+            "在这<span class='hnt'>千钧一发<\/span>, 万分危急的时候, 援军到了<br>Zài zhè <span class='hnt'>qiān jūn yī fà<\/span>, wànfēn wēijí de shíhou, yuánjūn dàoliǎo.<br>И в кризисный момент, когда все висело на волоске, прибыло подкрепление.",
+            "<span class='hnt'>刻不容缓<\/span>的行动<br><span class='hnt'>kè bù róng huǎn<\/span> de xíngdòng<br>действие, не терпящее промедления.",
+            "他们都<span class='hnt'>迫不及待<\/span>地想知道发生了什么事。<br>Tāmen dōu <span class='hnt'>pò bù jí dài<\/span> de xiǎng zhīdao fāshēng le shénme shì.<br>Им не терпелось узнать, что-же произошло.",
+            "<span class='hnt'>十万火急<\/span>的电报<br><span class='hnt'>shí wàn huǒ jí<\/span> de diànbào<br>Срочная телеграмма.",
+            "<span class='hnt'>火烧眉毛<\/span>的事儿<br><span class='hnt'>huǒ shāo méi máo<\/span> de shìér<br>дело крайней срочности.",
+            "母亲寄来两万块钱, 解了我<span class='hnt'>燃眉之急<\/span><br>Mǔqin jìlái liǎngwàn kuài qián, jiě le wǒ <span class='hnt'>rán méi zhī jí<\/span>.<br>Мать прислала мне 20 000 юаней, решив мою насущную потребность."
+        ]
+    },
+    {
+        "name": "Счастье, радость",
+        "description": [
+            "слегка улыбнуться, слабо улыбнуться<br>",
+            "сиять улыбкой; быть одной сплошной улыбкой; улыбка была настолько широкой, что казалось слетела с лица<br>",
+            "быть приятно удивленным; обрадоваться (неожиданному выигрышу, хорошим новостям и т. д.); радость, превосходящая (все) ожидания<br>",
+            "переполнен\/переполнен радостью; невероятно счастлив; откровенное ликование; радость не знала границ<br>"
+        ],
+        "answer": [
+            "微微一笑 <br> wēi wēi yī xiào",
+            "笑容可掬 <br> xiào róng kě jū",
+            "喜出望外 <br> xǐ chū wàng wài",
+            "乐不可支 <br> lè bù kě zhī"
+        ],
+        "examples": [
+            "他向她<span class='hnt'>微微一笑<\/span><br>tā xiàng tā <span class='hnt'>wēi wēi yī xiào<\/span><br>Он слегка ей улыбнулся<br>她带着优越感<span class='hnt'>微微一笑<\/span><br>tā dàizhe yōuyuègǎn <span class='hnt'>wēiwēiyīxiào<\/span><br>Она снисходительно улыбнулась",
+            "他一跃而起，<span class='hnt'>笑容可掬<\/span><br>tā yīyuèérqǐ <span class='hnt'>xiào róng kě jū<\/span><br>Он вскочил на ноги широко улыбаясь",
+            "听说我们队得了冠军，大家都<span class='hnt'>喜出望外<\/span><br>tīngshuō wǒmenduì dé le guànjūn dàjiādōu <span class='hnt'>xǐ chū wàng wài<\/span><br>Мы все очень обрадовались, когда узнали, что наша команда выиграла чемпионат.<br>他见到她的第一反应竟是<span class='hnt'>喜出望外<\/span><br>tā jiàndào tā de dì yī fǎnyìng jìng shì <span class='hnt'>xǐchūwàngwài<\/span><br>Его первой реакцией, когда он увидел ее, была внезапная эйфория",
+            "我们听到这个消息都<span class='hnt'>乐不可支<\/span><br>wǒmen tīngdào zhège xiāoxi dōu <span class='hnt'>lè bù kě zhī<\/span><br>Мы все были преисполнены ликованием от этой новости<br>他因为中了彩票而<span class='hnt'>乐不可支<\/span><br>tā yīnwèi zhòngle cǎipiào ér <span class='hnt'>lèbùkězhī<\/span><br>Он был на седьмом небе от счастья, потому что выиграл в лотерею."
+        ]
+    },
+    {
+        "name": "Слезы, печаль",
+        "description": [
+            "хотелось плакать, но слез не было",
+            "потерять контроль над собой и разрыдаться",
+            "безутешно рыдать; плакать так сильно, что не получается издать ни звука; задыхаться от рыданий",
+            "уронить несколько тихих слез; слезы текут по щекам"
+        ],
+        "answer": [
+            "欲哭无泪 <br> yù kū wú lèi",
+            "失声痛哭 <br> shī shēng tòng kū",
+            "泣不成声 <br> qì bù chéng shēng",
+            "潸然泪下 <br> shān rán lèi xià"
+        ],
+        "examples": [
+            "这次打击之大使她<span class='hnt'>欲哭无泪<\/span><br>zhècì dǎjī zhīdà shǐ tā <span class='hnt'>yù kū wú lèi<\/span><br>Удар был настолько сильным, что у нее не оставалось сил, чтобы плакать",
+            "他如此体贴关心，我忍不住<span class='hnt'>失声痛哭<\/span><br>tā rúcǐ tǐtiēguānxīn wǒ rěnbuzhù <span class='hnt'>shī shēng tòng kū<\/span><br>Его доброта и забота тронули меня до слез",
+            "说到伤心处，他<span class='hnt'>泣不成声<\/span><br>shuōdào shāngxīnchù tā <span class='hnt'>qì bù chéng shēng<\/span><br>Когда он дошел до самой грустной части истории, то задохнулся от рыданий.",
+            "我张嘴回答却<span class='hnt'>潸然泪下<\/span><br>wǒ zhāngzuǐ huídá què <span class='hnt'>shān rán lèi xià<\/span><br>Я открыл рот, чтобы ответить и залился слезами.<br>这些年轻女士中有几位动不动就<span class='hnt'>潸然泪下<\/span><br>zhèxiē niánqīng nǚshìzhōng yǒu jǐwèi dòngbudòng jiù <span class='hnt'>shānránlèixià<\/span><br>Некоторые из этих барышень пускают слезу при малейшей оказии"
+        ]
+    },
+    {
+        "name": "Скромность",
+        "description": [
+            "Человек большой мудрости выглядит глупым; мудрость часто скрывается под незадачливостью",
+            "Не приписывать себе заслуги за свои достижения",
+            "Избегать тщеславия и импульсивности",
+            "Иметь ум, открытый как долина — быть чрезвычайно скромным; быть открытым для убеждений; свободным от гордости и предрассудков",
+            "Питаться простой пищей; вести аскетичный образ жизни",
+            "Недооценивать себя; необоснованно принижать себя; чрезмерно унижать себя"
+        ],
+        "answer": [
+            "大智若愚 <br> dà zhì ruò yú",
+            "功成不居 <br> gōng chéng bù jū",
+            "戒骄戒躁 <br> jiè jiāo jiè zào",
+            "虚怀若谷 <br> xū huái ruò gǔ",
+            "粗茶淡饭 <br> cū chá dàn fàn",
+            "妄自菲薄 <br> wàng zì fěi bó"
+        ],
+        "examples": [
+            "他不善交际,<span class='hnt'>大智若愚<\/span>,比夸夸其谈之辈强过百倍<br>tā bùshàn jiāojì , <span class='hnt'>dà zhì ruò yú<\/span> , bǐ kuākuāqítán zhī bèi qiángguò bǎibèi<br>Он не очень коммуникабелен, но за его неуклюжестью скрыт глубокий ум. И он во сто крат способнее хвастунов",
+            "航海家博德荣获了国家最高勋章,他却<span class='hnt'>功成不居<\/span>。他说,航海是集体的事业,没有哪一个人能承受得起大自然的挑战<br>hánghǎijiā bódé rónghuò le guójiā zuìgāo xūnzhāng , tā què <span class='hnt'>gōng chéng bù jū<\/span> 。 tā shuō , hánghǎi shì jítǐ de shìyè , méiyǒu nǎ yī gè rén néng chéngshòu dé qǐdà zìrán de tiāozhàn<br>штурман Боде был награжден высшей государственной медалью, но отказался почивать на лаврах. Он сказал, что навигация — это коллективное дело, и никто в одиночку не может противостоять вызовам природы.",
+            "我们应谦虚谨慎，<span class='hnt'>戒骄戒躁<\/span>，全心全意为人民服务<br>wǒmen yīng qiānxū jǐnshèn <span class='hnt'>jiè jiāo jiè zào<\/span> quánxīn quányì wèi rénmín fúwù<br>Мы должны быть скромными и благоразумными, остерегаться высокомерия и опрометчивости и служить народу всем сердцем и душой.",
+            "往往越有知识的人越<span class='hnt'>虚怀若谷<\/span><br>wǎngwǎng yuè yǒu zhīshi de rén yuè <span class='hnt'>xū huái ruò gǔ<\/span><br>Обычно люди, обладающие большими знаниями, более скромны.",
+            "他习惯于过着<span class='hnt'>粗茶淡饭<\/span>的生活<br>Tā xíguàn yú guò zhe <span class='hnt'>cūchádànfàn<\/span> de shēnghuó<br>Он привык к аскетичной жизни.",
+            "我老是<span class='hnt'>妄自菲薄<\/span>，没有信心<br>wǒ lǎoshì <span class='hnt'>wàng zì fěi bó<\/span> méiyǒu xìnxīn<br>Я всегда думал о себе только самое худшее и не имел никакой уверенности в себе"
+        ]
+    },
+    {
+        "name": "Эрудиция, образование",
+        "description": [
+            "Будь блестящим человеком с широкими познаниями",
+            "Учёный, образованный человек",
+            "Быть глубоко образованным и талантливым; политически проницательным; обладать знаниями и способностями",
+            "Обладать энциклопедическими познаниями",
+            "Сосредоточить внимание на чем-либо; погрузиться в это; быть поглощенным чем-либо",
+            "Десять лет учёбы у холодного окна — долгие годы упорного обучения студента."
+        ],
+        "answer": [
+            "博学多才 <br> bó xué duō cái",
+            "饱学之士 <br> bǎo xué zhī shì",
+            "满腹经纶 <br> mǎn fù jīng lún",
+            "博闻强识 <br> bó wén qiáng zhì",
+            "全神贯注 <br> quán shén guàn zhù",
+            "十年寒窗 <br> shí nián hán chuāng"
+        ],
+        "examples": [
+            "一部<span class='hnt'>博学多才<\/span>的作品<br>yī bù <span class='hnt'>bóxuéduōcái<\/span> de zuòpǐn<br>Работа большой эрудиции и оригинальности.",
+            "<span class='hnt'>饱学之士<\/span>大言不惭地承认，他们尚不知霍桑和梅尔维尔为何许人，诸如此类的事是屡见不鲜的<br><span class='hnt'>bǎoxuézhīshì<\/span> dàyánbùcán de chéngrèn tāmen shàng bùzhī huòsāng hé méiěrwéiěr wéi héxǔrén zhūrúcǐlèi de shì shì lǚjiànbùxiān de<br>Нередко можно было услышать, как в остальном хорошо начитанные люди без смущения признавались в незнании Готорна или Мелвилла.",
+            "他就是那位<span class='hnt'>满腹经纶<\/span>的诗人<br>tā jiù shì nà wèi <span class='hnt'>mǎnfùjīnglún<\/span> de shīrén<br>Он глубоко эрудированный и талантливый поэт<br>他<span class='hnt'>满腹经纶<\/span>，是个不可多得的人才<br>tā <span class='hnt'>mǎnfùjīnglún<\/span> shì gè bùkěduōdé de réncái<br>Он обладает большими знаниями и является редким гением",
+            "热情友好又<span class='hnt'>博闻强识<\/span>的服务生<br>rèqíng yǒuhǎo yòu <span class='hnt'>bówénqiángzhì<\/span> de fúwùshēng<br>Дружелюбный и хорошо информированный официант",
+            "她<span class='hnt'>全神贯注<\/span>地听演讲者讲话<br>Tā <span class='hnt'>quánshénguànzhù<\/span> de tīng yǎnjiǎng zhě jiǎnghuà<br>Она слушала говорящего с пристальным вниманием.",
+            "十年寒窗无人问，一举成名天下知（高明“琵琶行”）<br>Shí nián hánchuāng wú rén wèn, yījǔ chéngmíng tiānxià zhī (gāomíng ‘pípá xíng’)<br>Десять лет упорной учебы остаются незамеченными, но один успех приносит славу по всей стране (из «Песни Пипы» Гао Мина)."
+        ]
+    },
+    {
+        "name": "Одежда, наряд",
+        "description": [
+            "Нарядно одетый; в праздничном одеянии; украшенный красными лентами и цветами",
+            "Наряжаться; одеваться в лучшую одежду; быть щеголем; быть нарядно одетым",
+            "Одетый в лохмотья; изношенная одежда; оборванный вид",
+            "Одетый с иголочки; элегантно одетый; опрятный и аккуратный внешний вид",
+            "В элегантном костюме; в деловом костюме и кожаной обуви"
+        ],
+        "answer": [
+            "披红挂彩 <br> pī hóng guà cǎi",
+            "盛装打扮 <br> shèng zhuāng dǎ bàn",
+            "衣衫褴褛 <br> yī shān lán lǚ",
+            "衣冠楚楚 <br> yī guān chǔ chǔ",
+            "西装革履 <br> xī zhuāng gé lǚ"
+        ],
+        "examples": [
+            "节日里，街道上<span class='hnt'>披红挂彩<\/span>，热闹非凡<br>jiérì lǐ jiēdào shàng <span class='hnt'>pī hóng guà cǎi<\/span> rènaofēifán<br>В праздничные дни улицы украшены красными лентами и цветами, и царит оживление.",
+            "她总是<span class='hnt'>盛装打扮<\/span>，引人注目<br>tā zǒngshì <span class='hnt'>shèngzhuāngdǎbàn<\/span> yǐnrénzhùmù<br>Она всегда наряжается, привлекая внимание.",
+            "他穿得<span class='hnt'>衣衫褴褛<\/span>，看起来很可怜<br>tā chuān de <span class='hnt'>yīshānlánlǚ<\/span> kàn qǐlái hěn kělián<br>Он был одет в лохмотья и выглядел очень жалко.",
+            "他总是<span class='hnt'>衣冠楚楚<\/span>地出现在公众场合<br>tā zǒngshì <span class='hnt'>yīguānchǔchǔ<\/span> de chūxiàn zài gōngzhòng chǎnghé<br>Он всегда элегантно одет, когда появляется на публике.",
+            "他今天<span class='hnt'>西装革履<\/span>，显得格外精神<br>tā jīntiān <span class='hnt'>xīzhuānggélǚ<\/span> xiǎnde géwài jīngshén<br>Сегодня он в деловом костюме и кожаной обуви, и выглядит особенно энергичным."
+        ]
+    },
+    {
+        "name": "Травмы, повреждения",
+        "description": [
+            "Повсюду травмы и раны; вся в синяках и ссадинах",
+            "Повредить мышцы и кости; получить серьёзную травму",
+            "Быть покрытым порезами и синяками; быть избитым и израненным",
+            "Быть весь в синяках и ссадинах; быть покрытым ранами и ушибами"
+        ],
+        "answer": [
+            "伤痕累累 <br> shāng hén lěi lěi",
+            "伤筋动骨 <br> shāng jīn dòng gǔ",
+            "遍体鳞伤 <br> biàn tǐ lín shāng",
+            "体无完肤 <br> tǐ wú wán fū"
+        ],
+        "examples": [
+            "战士们个个<span class='hnt'>伤痕累累<\/span>，但个个精神抖擞<br>zhànshìmen gègè <span class='hnt'>shānghénlěilěi<\/span> dàn gègè jīngshén dǒusǒu<br>Солдаты были избиты и покрыты синяками, но все они были в приподнятом настроении.<br>他在事故中受了重伤，<span class='hnt'>伤痕累累<\/span>，流了很多血<br>Tā zài shìgù zhōng shòu le zhòngshāng, <span class='hnt'>shānghénliúxiě<\/span> liú le hěnduō xiě<br>В результате аварии он получил серьёзные травмы, был ранен и сильно истекал кровью.",
+            "他在那次事故中<span class='hnt'>伤筋动骨<\/span>，休息了好几个月才恢复过来<br>Tā zài nà cì shìgù zhōng <span class='hnt'>shāngjīndònggǔ<\/span> xiūxi le hǎo jǐ gè yuè cái huīfù guòlái<br>В той аварии он получил серьёзные травмы, и на восстановление ушло несколько месяцев.<br>脸上身上虽见伤痕，并未 <span class='hnt'>伤筋动骨<\/span><br>liǎn shàng shēn shàng suī jiàn shānghén bìng wèi <span class='hnt'>shāngjīndònggǔ<\/span><br>Несмотря на видимые раны на лице и теле, серьёзных травм нет.",
+            "他被打得<span class='hnt'>遍体鳞伤<\/span>，几乎认不出来了<br>Tā bèi dǎ de <span class='hnt'>biàntǐlínshāng<\/span> jīhū rèn bù chū lái le<br>Он был весь избит и покрыт синяками, его было почти не узнать",
+            "在该部戏剧上演时，当时的评论着实将其批得<span class='hnt'>体无完肤<\/span><br>Zài gāi bù xìjù shàngyǎn shí, dāngshí de pínglùn zhuóshí jiāng qí pī dé <span class='hnt'>tǐwúwánfū<\/span><br>Критики буквально разнесли пьесу в пух и прах, когда она вышла на экраны"
+        ]
+    }
+]

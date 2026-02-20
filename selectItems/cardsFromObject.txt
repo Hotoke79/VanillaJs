@@ -1,0 +1,67 @@
+<div id="card-container"></div>
+
+<script>
+  const data = {
+    name: "Erudition",
+    description: [
+      "Be a brilliant man of wide learning",
+      "A learned scholar; a man of learning",
+      "Be profoundly learned and talented; politically astute; possessing learning and ability",
+      "Have encyclopaedic knowledge"
+    ],
+    answer: [
+      "博学多才 <br> bó xué duō cái",
+      "饱学之士 <br> bǎo xué zhī shì",
+      "满腹经纶 <br> mǎn fù jīng lún",
+      "博闻强识 <br> bó wén qiáng zhì"
+    ],
+    examples: [
+      "一部<span class='hnt'>博学多才</span>的作品<br>yī bù <span class='hnt'>bóxuéduōcái</span> de zuòpǐn<br>A work of great erudition and originality",
+      "<span class='hnt'>饱学之士</span>大言不惭地承认，他们尚不知霍桑和梅尔维尔为何许人，诸如此类的事是屡见不鲜的<br><span class='hnt'>bǎoxuézhīshì</span> dàyánbùcán de chéngrèn tāmen shàng bùzhī huòsāng hé méiěrwéiěr wéi héxǔrén zhūrúcǐlèi de shì shì lǚjiànbùxiān de<br>It was not uncommon to hear otherwise well-read men confess to an ignorance of Hawthorne or Melville without embarrassment",
+      "他就是那位<span class='hnt'>满腹经纶</span>的诗人<br>tā jiù shì nà wèi <span class='hnt'>mǎnfùjīnglún</span> de shīrén<br>He is the profoundly learned and talented poet<br>他<span class='hnt'>满腹经纶</span>，是个不可多得的人才<br>tā <span class='hnt'>mǎnfùjīnglún</span> shì gè bùkěduōdé de réncái<br>He has great knowledge and is a rare genius",
+      "热情友好又<span class='hnt'>博闻强识</span>的服务生<br>rèqíng yǒuhǎo yòu <span class='hnt'>bówénqiángzhì</span> de fúwùshēng<br>warm, friendly and well-informed waiter"
+    ]
+  };
+
+  const container = document.getElementById("card-container");
+
+  // Create a card element
+  function createCard(title, items) {
+    const card = document.createElement("div");
+    card.className = "card";
+
+    const heading = document.createElement("h3");
+    heading.textContent = title;
+    card.appendChild(heading);
+
+    const list = document.createElement("ul");
+    items.forEach(item => {
+      const li = document.createElement("li");
+      li.innerHTML = item; // use innerHTML to preserve <br> and <span>
+      list.appendChild(li);
+    });
+    card.appendChild(list);
+
+    return card;
+  }
+
+  // Render cards
+  container.appendChild(createCard("Description", data.description));
+  container.appendChild(createCard("Answer", data.answer));
+  container.appendChild(createCard("Examples", data.examples));
+</script>
+
+<style>
+  .card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 10px;
+    background: #f9f9f9;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+  }
+  .card h3 {
+    margin-top: 0;
+    color: #333;
+  }
+</style>
