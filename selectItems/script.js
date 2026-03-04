@@ -19,11 +19,29 @@ document.addEventListener('DOMContentLoaded', () => {
             if (selectedItems.some(selected => selected.id === item.id)) {
                 card.classList.add('selected');
             }
+/* -------------WHOLE CARD SELECTION-------------- */
+            // card.innerHTML = `
+            //     <h3>${item.name}</h3>
+            //     <p>${item.description}</p>
+            // `;
+//             -------------ROUND CHECKBOX--------------
+//             card.innerHTML = `
+//     <div class="checkmark ${selectedItems.some(s => s.id === item.id) ? 'checked' : ''}"></div>
+//     <h3>${item.name}</h3>
+//     <p>${item.description}</p>
+// `;
 
-            card.innerHTML = `
-                <h3>${item.name}</h3>
-                <p>${item.description}</p>
-            `;
+card.innerHTML = `
+    
+    <div class="checkmark ${selectedItems.some(s => s.id === item.id) ? 'checked' : ''}">
+        <span class="tick">✔</span>
+    </div>
+
+    <h3>${item.name}</h3>
+    <p>${item.description}</p>
+`;
+
+
 
             card.addEventListener('click', () => {
                 toggleSelection(item, card);
@@ -41,24 +59,54 @@ document.addEventListener('DOMContentLoaded', () => {
         );
         renderCards(filteredItems);
     }
-
+//-------------WHOLE CARD SELECTION-------------- 
     // Function to handle card selection/deselection
-    function toggleSelection(item, cardElement) {
-        const index = selectedItems.findIndex(selected => selected.id === item.id);
+    // function toggleSelection(item, cardElement) {
+    //     const index = selectedItems.findIndex(selected => selected.id === item.id);
 
-        if (index > -1) {
-            // Item is already selected, so deselect it
-            selectedItems.splice(index, 1);
-            cardElement.classList.remove('selected');
-        } else {
-            // Item is not selected, so select it
-            selectedItems.push(item);
-            cardElement.classList.add('selected');
-        }
+    //     if (index > -1) {
+    //         // Item is already selected, so deselect it
+    //         selectedItems.splice(index, 1);
+    //         cardElement.classList.remove('selected');
+    //     } else {
+    //         // Item is not selected, so select it
+    //         selectedItems.push(item);
+    //         cardElement.classList.add('selected');
+    //     }
 
-        // Save the updated array to local storage
-        localStorage.setItem(localStorageKey, JSON.stringify(selectedItems));
+    //     // Save the updated array to local storage
+    //     localStorage.setItem(localStorageKey, JSON.stringify(selectedItems));
+    // }
+
+    //-------------ROUND CHECKBOX-------------- 
+// function toggleSelection(item, cardElement) {
+//     const index = selectedItems.findIndex(selected => selected.id === item.id);
+//     const checkmark = cardElement.querySelector('.checkmark');
+
+//     if (index > -1) {
+//         selectedItems.splice(index, 1);
+//         checkmark.classList.remove('checked');
+//     } else {
+//         selectedItems.push(item);
+//         checkmark.classList.add('checked');
+//     }
+
+//     localStorage.setItem(localStorageKey, JSON.stringify(selectedItems));
+// }
+function toggleSelection(item, cardElement) {
+    const index = selectedItems.findIndex(selected => selected.id === item.id);
+    const checkmark = cardElement.querySelector('.checkmark');
+
+    if (index > -1) {
+        selectedItems.splice(index, 1);
+        checkmark.classList.remove('checked');
+    } else {
+        selectedItems.push(item);
+        checkmark.classList.add('checked');
     }
+
+    localStorage.setItem(localStorageKey, JSON.stringify(selectedItems));
+}
 
     // Event listener for the search input
     searchInput.addEventListener('input', filterCards);
